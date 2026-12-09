@@ -55,6 +55,9 @@ Here we illustrate instantiation of CONR using GDPR Article 33. The controller n
 <img src="docs/figures/GDPR Example.png" width="600" alt="cco Conceptual Model"/>
 </div>
 
+*Figure 3: CONR instantiation of selected requirements from GDPR Article 33. The figure shows an ABox example: the first line in each node denotes an individual, while the class type is shown in brackets. Quoted text boxes and date values denote datatype literals. Italic edge labels denote CONR properties. Dashed arrows denote CONR:modifiesNorm links from exceptions to the norms they modify.*
+
+
 CONR instantiation of selected requirements from GDPR Article 33 [gdprinfo_art33_2016]. Nodes represent CONR individuals, with their types shown in brackets. Literal text values represent datatype values. Italic labels denote CONR properties. Dashed arrows denote `cco:modifiesNorm` links from exceptions to the norms they modify.
 
 This example draws on all seven modelling patterns: the regulation and norm pattern to link GDPR to its norms, deontic classification to type the obligations, role-based applicability to scope norms to controller and processor roles, actions and resources to represent regulated behaviour and targets, conditions and exceptions to capture the 72-hour constraint and the risk exemption, and temporal scope to record the regulation's validity start date. Assessing whether the conditions hold in a specific incident requires incident-specific data and is outside the scope of CONR.
