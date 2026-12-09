@@ -28,6 +28,7 @@ Scoring: ✓ = 1, ◐ = 0.5, ✗ = 0.
 | ODRL | 6 | 2 | 1 | 78% |
 | FIBO | 6 | 1 | 2 | 72% |
 | NRV | 5 | 1 | 3 | 61% |
-| GDPRtEXT | 4 | 2 | 3 | 56% |
+| GDPRtEXT | 3 | 3 | 3 | 50% |
+| CoMOn | 0 | 1 | 8 | 6% |
 
-CONR covers all recurring structural concepts identified across the reviewed ontologies, which individually cover 56–94% of these concepts (around 74% on average). CONR consolidates them into a single lightweight core.
+CONR covers all nine recurring structural features identified in the review. Across the seven comparison resources, weighted coverage ranges from 6% to 94%, averaging 63.5%. CONR consolidates them into a single lightweight core.
