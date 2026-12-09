@@ -1,6 +1,6 @@
 ## Related Ontologies Comparison
 
-The table below compares CONR's core structural concepts against six representative legal and compliance ontologies reviewed during its development: LKIF, LegalRuleML, ODRL, FIBO, GDPRtEXT, and NRV (Normative Requirements Vocabulary). It shows that these concepts recur across existing ontologies, which each cover a subset of them.
+The table below compares CONR's core structural concepts against six representative legal and compliance ontologies reviewed during its development: LKIF, LegalRuleML, ODRL, FIBO,  GDPRtEXT, NRV (Normative Requirements Vocabulary), and CoMOn. It shows that these concepts recur across existing ontologies, which each cover a subset of them.
 
 **Legend:** ✓ explicitly modelled · ◐ partial or different form · ✗ not modelled
 
