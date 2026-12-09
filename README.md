@@ -45,13 +45,20 @@ The ontology is archived on Zenodo with a persistent DOI: [10.5281/zenodo.207031
 
 *Figure 2: Intended layered use of CONR, showing domain-specific extensions instantiated with representative regulations from different compliance domains.*
 
-### GDPR Article 33 Instantiation Example
+### Modelling Example
+
+Here we illustrate instantiation of CONR using GDPR Article [gdprinfo_art33_2016], paragraphs 1 and 2. This regulation covers the data controller notifying a competent supervisory authority after a personal data breach within a 72-hour period, the exception where the breach is unlikely to create risk for natural persons, the need to provide reasons for delayed notification, and processor notification to the controller. In CONR, GDPR is represented as a `cco:Regulation`, with its validity start date aligned to its application date, 25 May 2018. Each clause-level requirement is represented as a `cco:Norm` specified by the regulation. The figure below illustrates this instantiation.
+
+Here we illustrate instantiation of CONR using GDPR Article 33. The controller notification requirement is instantiated as a `cco:Obligation` linked to the GDPR via `cco:specifiesNorm`. It is scoped to the *controller* role using `cco:appliesToRole`. The required behaviour is represented as a `cco:Action` linked through `cco:hasAction`, with the expression from the source text. The notification object is represented as a `cco:Resource` linked via `cco:hasObject`. The 72-hour timing constraint is represented as a `cco:Condition` linked via `cco:appliesUnder`. The exemption is represented as a `cco:Exception` linked through `cco:hasException` and `cco:modifiesNorm`, with its applicability captured by a related `cco:Condition` through `cco:hasCondition`.
+
 <div align="center">
 <img src="docs/figures/GDPR Example.png" width="600" alt="cco Conceptual Model"/>
 </div>
 
+CONR instantiation of selected requirements from GDPR Article 33 [gdprinfo_art33_2016]. Nodes represent CONR individuals, with their types shown in brackets. Literal text values represent datatype values. Italic labels denote CONR properties. Dashed arrows denote `cco:modifiesNorm` links from exceptions to the norms they modify.
 
-*Figure 3: CONR instantiation of selected requirements from GDPR Article 33. The figure shows an ABox example: the first line in each node denotes an individual, while the class type is shown in brackets. Quoted text boxes and date values denote datatype literals. Italic edge labels denote CONR properties. Dashed arrows denote CONR:modifiesNorm links from exceptions to the norms they modify.*
+This example draws on all seven modelling patterns: the regulation and norm pattern to link GDPR to its norms, deontic classification to type the obligations, role-based applicability to scope norms to controller and processor roles, actions and resources to represent regulated behaviour and targets, conditions and exceptions to capture the 72-hour constraint and the risk exemption, and temporal scope to record the regulation's validity start date. Assessing whether the conditions hold in a specific incident requires incident-specific data and is outside the scope of CONR.
+
 
 ---
 
