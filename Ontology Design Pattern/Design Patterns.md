@@ -9,7 +9,9 @@ CONR distinguishes temporal scope at two levels to reflect a nuanced difference 
 ---
 
 ## 2. Agent-Role-Obligation Pattern
-To determine which agents are subject to which obligations at a given point in time, CONR combines role-based norm applicability with time-bounded role holding. A norm is scoped to a role via `cco:appliesToRole`, and an agent holds a role through a `cco:RoleHolding` instance linked via `cco:holdsRole`, recording a mandatory start date and an optional end date. An agent is therefore subject to a norm when the norm's applicability period intersects with the agent's role holding period. This pattern supports compliance queries that identify which agents are bound by which obligations during a specific time window.
+To identify agents whose roles match an obligation's role scope on a given date, CONR combines role-based norm applicability with time-bounded role holding. A norm is scoped to a role via \texttt{cco:appliesToRole}, and an agent holds a role through a \texttt{cco:RoleHolding} instance 
+linked via \texttt{cco:holdsRole}. This instance identifies the role via \texttt{cco:hasRole} and records a mandatory start date and an
+optional end date. A query can check whether the given date falls within both the agent's role-holding period and the obligation's recorded applicability period. Determining whether the obligation applies also requires considering any conditions and exceptions.
 
 ---
 
