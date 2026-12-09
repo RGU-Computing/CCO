@@ -1,6 +1,6 @@
-# Core Compliance Ontology (cco)
+# CONR Compliance Ontology (cco)
 
-cco, a domain- independent ontology that captures commonly occurring structural patterns found in existing compliance ontologies, including norms and their deontic types, prescribed actions, applicability conditions, exceptions, role-based applicability, and temporal scope. cco also models the agents and roles involved in issuing and complying with regulations. A two-stage evaluation strategy is used: first, competency question-based SPARQL verification checks that the required modelling patterns are present in the cco schema; second, an LLM-assisted cross-domain evaluation examines whether clause-level requirements from four compliance domains can be structurally represented using cco.
+CONR, a domain- independent ontology that captures commonly occurring structural patterns found in existing compliance ontologies, including norms and their deontic types, prescribed actions, applicability conditions, exceptions, role-based applicability, and temporal scope. cco also models the agents and roles involved in issuing and complying with regulations. A two-stage evaluation strategy is used: first, competency question-based SPARQL verification checks that the required modelling patterns are present in the cco schema; second, an LLM-assisted cross-domain evaluation examines whether clause-level requirements from four compliance domains can be structurally represented using cco.
 
 ## Documentation
 
@@ -10,7 +10,7 @@ Full ontology documentation is available at:
 The ontology is archived on Zenodo with a persistent DOI: [10.5281/zenodo.20703107](https://doi.org/10.5281/zenodo.20703107)
 
 ---
-## cco Statistics
+## CONR Statistics
  
 | Metric | Count |
 |--------|:-----:|
@@ -30,20 +30,20 @@ The ontology is archived on Zenodo with a persistent DOI: [10.5281/zenodo.207031
 
 ---
 
-### cco Conceptual Model
+### CONR Conceptual Model
 <div align="center">
-<img src="docs/figures/model-diagram.png" width="600" alt="cco Conceptual Model"/>
+<img src="docs/figures/model-diagram.png" width="600" alt="CONR Conceptual Model"/>
 </div>
 
-*Figure 1: The Core Compliance Ontology (cco) conceptual model. Beige nodes represent normative classes (regulations, norms, conditions, exceptions, and deontic types), blue nodes represent contextual classes (agents, roles, role holdings, actions, and resources), and green ellipses represent datatype values.*
+*Figure 1: The Core Compliance Ontology (CONR) conceptual model. Beige nodes represent normative classes (regulations, norms, conditions, exceptions, and deontic types), blue nodes represent contextual classes (agents, roles, role holdings, actions, and resources), and green ellipses represent datatype values.*
 
-### cco Layered Architecture
+### CONR Layered Architecture
 <div align="center">
 <img src="docs/figures/cco-layers.png" width="600" alt="cco Conceptual Model"/>
 </div>
 
 
-*Figure 2: Intended layered use of cco, showing domain-specific extensions instantiated with representative regulations from different compliance domains.*
+*Figure 2: Intended layered use of CONR, showing domain-specific extensions instantiated with representative regulations from different compliance domains.*
 
 ### GDPR Article 33 Instantiation Example
 <div align="center">
@@ -51,7 +51,7 @@ The ontology is archived on Zenodo with a persistent DOI: [10.5281/zenodo.207031
 </div>
 
 
-*Figure 3: cco instantiation of selected requirements from GDPR Article 33. The figure shows an ABox example: the first line in each node denotes an individual, while the class type is shown in brackets. Quoted text boxes and date values denote datatype literals. Italic edge labels denote cco properties. Dashed arrows denote cco:modifiesNorm links from exceptions to the norms they modify.*
+*Figure 3: CONR instantiation of selected requirements from GDPR Article 33. The figure shows an ABox example: the first line in each node denotes an individual, while the class type is shown in brackets. Quoted text boxes and date values denote datatype literals. Italic edge labels denote CONR properties. Dashed arrows denote CONR:modifiesNorm links from exceptions to the norms they modify.*
 
 ---
 
