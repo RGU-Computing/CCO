@@ -1,16 +1,16 @@
-# Core Compliance Ontology (CONR)
+# Core Compliance Ontology (CCO)
 
-CONR, a domain- independent ontology that captures commonly occurring structural patterns found in existing compliance ontologies, including norms and their deontic types, prescribed actions, applicability conditions, exceptions, role-based applicability, and temporal scope. CONR also models the agents and roles involved in issuing and complying with regulations. A two-stage evaluation strategy is used: first, competency question-based SPARQL verification checks that the required modelling patterns are present in the CONR schema; second, an LLM-assisted cross-domain evaluation examines whether clause-level requirements from four compliance domains can be structurally represented using CONR.
+CCO, a domain- independent ontology that captures commonly occurring structural patterns found in existing compliance ontologies, including norms and their deontic types, prescribed actions, applicability conditions, exceptions, role-based applicability, and temporal scope. CCO also models the agents and roles involved in issuing and complying with regulations. A two-stage evaluation strategy is used: first, competency question-based SPARQL verification checks that the required modelling patterns are present in the CCO schema; second, an LLM-assisted cross-domain evaluation examines whether clause-level requirements from four compliance domains can be structurally represented using CCO.
 
 ## Documentation
 
 Full ontology documentation is available at:
-**https://www.w3id.org/CONR/CONR**
+**https://www.w3id.org/CCO/CCO**
 
 The ontology is archived on Zenodo with a persistent DOI: [10.5281/zenodo.20703107](https://doi.org/10.5281/zenodo.20703107)
 
 ---
-## CONR Statistics
+## CCO Statistics
  
 | Metric | Count |
 |--------|:-----:|
@@ -30,44 +30,44 @@ The ontology is archived on Zenodo with a persistent DOI: [10.5281/zenodo.207031
 
 ---
 
-### CONR Conceptual Model
+### CCO Conceptual Model
 <div align="center">
-<img src="docs/figures/model-diagram.png" width="600" alt="CONR Conceptual Model"/>
+<img src="docs/figures/model-diagram.png" width="600" alt="CCO Conceptual Model"/>
 </div>
 
-*Figure 1: The Core Compliance Ontology (CONR) conceptual model. Beige nodes represent normative classes (regulations, norms, conditions, exceptions, and deontic types), blue nodes represent contextual classes (agents, roles, role holdings, actions, and resources), and green ellipses represent datatype values.*
+*Figure 1: The Core Compliance Ontology (CCO) conceptual model. Beige nodes represent normative classes (regulations, norms, conditions, exceptions, and deontic types), blue nodes represent contextual classes (agents, roles, role holdings, actions, and resources), and green ellipses represent datatype values.*
 
-### CONR Layered Architecture
+### CCO Layered Architecture
 <div align="center">
-<img src="docs/figures/CONR-layers.png" width="600" alt="CONR Conceptual Model"/>
+<img src="docs/figures/CCO-layers.png" width="600" alt="CCO Conceptual Model"/>
 </div>
 
 
-*Figure 2: Intended layered use of CONR, showing domain-specific extensions instantiated with representative regulations from different compliance domains.*
+*Figure 2: Intended layered use of CCO, showing domain-specific extensions instantiated with representative regulations from different compliance domains.*
 
 ### GDPR Article 33 Instantiation Example
 <div align="center">
-<img src="docs/figures/GDPR Example.png" width="600" alt="CONR Conceptual Model"/>
+<img src="docs/figures/GDPR Example.png" width="600" alt="CCO Conceptual Model"/>
 </div>
 
 
-*Figure 3: CONR instantiation of selected requirements from GDPR Article 33. The figure shows an ABox example: the first line in each node denotes an individual, while the class type is shown in brackets. Quoted text boxes and date values denote datatype literals. Italic edge labels denote CONR properties. Dashed arrows denote CONR:modifiesNorm links from exceptions to the norms they modify.*
+*Figure 3: CCO instantiation of selected requirements from GDPR Article 33. The figure shows an ABox example: the first line in each node denotes an individual, while the class type is shown in brackets. Quoted text boxes and date values denote datatype literals. Italic edge labels denote CCO properties. Dashed arrows denote CCO:modifiesNorm links from exceptions to the norms they modify.*
 
 ---
 
 ## Repository Structure
 
 ```
-CONR/
-  CONR.ttl                      # The core CONR ontology in OWL/Turtle format, defining all classes, properties, and axioms
-CONR-BFO-Alignment/
-  CONR-BFO-Alignment.ttl        # Alignment ontology that imports CONR and defines alignments between CONR concepts and BFO and NRV.
-                               # Requires CONR to be imported alongside this ontology.
+CCO/
+  CCO.ttl                      # The core CCO ontology in OWL/Turtle format, defining all classes, properties, and axioms
+CCO-BFO-Alignment/
+  CCO-BFO-Alignment.ttl        # Alignment ontology that imports CCO and defines alignments between CCO concepts and BFO and NRV.
+                               # Requires CCO to be imported alongside this ontology.
   README.md
 
-CONR-Education-Usecase/
-  CONR-Education.ttl             # The CONR education domain extension, defining education-specific role classes and alignments to EFRO
-  CONR_V1.ttl                   # Local copy of the core CONR ontology used as a dependency in the education extension
+CCO-Education-Usecase/
+  CCO-Education.ttl             # The CCO education domain extension, defining education-specific role classes and alignments to EFRO
+  CCO_V1.ttl                   # Local copy of the core CCO ontology used as a dependency in the education extension
   catalog-v001.xml              # Ontology catalog file mapping imported IRIs to local file paths for the education extension
   imports/
     efro_module.owl             # A selected extract of EFRO classes used for alignment
@@ -87,24 +87,24 @@ Evaluation/
     Step 2/
       abox-sparql results/     # Generated ABox instance data (TTL) and SPARQL queries for each evaluated provision
       ABox and Sparql generation and evaluation.ipynb  # ABox generation and SPARQL evaluation notebook
-      CONR_shapes.ttl           # SHACL shapes file for validating ABox instances against CONR
+      CCO_shapes.ttl           # SHACL shapes file for validating ABox instances against CCO
       validation_results.csv   # Results of SHACL validation and SPARQL evaluation across all competency questions
       README.md
 
 Ontology Design Pattern/
-  design-patterns.md            # CONR modelling patterns
+  design-patterns.md            # CCO modelling patterns
 
 docs/                           # WIDOCO-generated ontology documentation
   index-en.html                 # Main documentation page
   index.html                    # Redirect to index-en.html
   figures/
-    CONR-model.png               # CONR conceptual model diagram (Figure 1)
-    CONR-layering.png            # CONR layered architecture diagram (Figure 2)
+    CCO-model.png               # CCO conceptual model diagram (Figure 1)
+    CCO-layering.png            # CCO layered architecture diagram (Figure 2)
     gdpr-example.png            # GDPR Article 33 instantiation diagram (Figure 3)
 
 LICENSE.md                      # CC-BY 4.0 licence
 README.md                       # This file
-Related Ontologies Comparison.md          # CONR comparison with existing ontologies
+Related Ontologies Comparison.md          # CCO comparison with existing ontologies
 
 ```
 ---
@@ -112,27 +112,27 @@ Related Ontologies Comparison.md          # CONR comparison with existing ontolo
 
 ## Evaluation
 
-CONR was evaluated through a two-stage strategy:
+CCO was evaluated through a two-stage strategy:
 
 **Stage 1: Competency Question-Based SPARQL Verification**
 
-Twenty competency questions (CQs) were defined to assess whether CONR provides the vocabulary required to represent its seven modelling patterns, organised into five categories: agent and role, norm and regulation, temporal scoping, exception and condition, and resource allocation. For each CQ, two SPARQL queries are provided: a SPARQL ASK query verifying schema-level axioms against the CONR TBox, and a SPARQL SELECT query demonstrating how the question can be answered against instance data. The full set of CQs and queries is available in `Evaluation/Stage 1 Evaluation/CQ Based SPARQL Verification.md`.
+Twenty competency questions (CQs) were defined to assess whether CCO provides the vocabulary required to represent its seven modelling patterns, organised into five categories: agent and role, norm and regulation, temporal scoping, exception and condition, and resource allocation. For each CQ, two SPARQL queries are provided: a SPARQL ASK query verifying schema-level axioms against the CCO TBox, and a SPARQL SELECT query demonstrating how the question can be answered against instance data. The full set of CQs and queries is available in `Evaluation/Stage 1 Evaluation/CQ Based SPARQL Verification.md`.
 
 **Stage 2: LLM-Assisted Cross-Domain Evaluation**
 
-An LLM-assisted cross-domain evaluation was conducted across four compliance domains (education funding, finance, healthcare, data protection). Of 1,587 generated competency questions, 1,556 (98.1%) were assessed as supported by CONR. A 10% sample of 156 CQs was further validated: 154 (98.7%) passed SHACL validation and 142 (91.0%) returned a non-empty SPARQL result.
+An LLM-assisted cross-domain evaluation was conducted across four compliance domains (education funding, finance, healthcare, data protection). Of 1,587 generated competency questions, 1,556 (98.1%) were assessed as supported by CCO. A 10% sample of 156 CQs was further validated: 154 (98.7%) passed SHACL validation and 142 (91.0%) returned a non-empty SPARQL result.
 
 ---
 
 ## Domain Extension
-A lightweight education domain extension is provided in `CONR-Education-Usecase/`, demonstrating how CONR can be extended. EFRO classes are aligned to CONR via `rdfs:subClassOf` and education-specific role classes are defined as subclasses of `CONR:Role`.
+A lightweight education domain extension is provided in `CCO-Education-Usecase/`, demonstrating how CCO can be extended. EFRO classes are aligned to CCO via `rdfs:subClassOf` and education-specific role classes are defined as subclasses of `CCO:Role`.
 
 ---
 
 ## Version
 | Version | Date | Description |
 |---|---|---|
-| CONR 1.0 | May 2026 | Initial release |
+| CCO 1.0 | May 2026 | Initial release |
 
 ---
 
@@ -144,7 +144,7 @@ This ontology is licensed under the Creative Commons Attribution 4.0 Internation
 ## Citation
 
 ```
-Arshad, U., Corsar, D., Nkisi-Orji, I.: CONR: A Core Compliance 
+Arshad, U., Corsar, D., Nkisi-Orji, I.: CCO: A Core Compliance 
 Ontology for Modelling the Normative Structure of Regulations. 
-Available at: https://github.com/RGU-Computing/CONR
+Available at: https://github.com/RGU-Computing/CCO
 ```
