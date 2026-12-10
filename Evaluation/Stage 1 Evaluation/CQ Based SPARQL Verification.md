@@ -1,6 +1,18 @@
 **Stage 1: Competency Question-Based SPARQL Verification**
 
-Twenty competency questions (CQs) were defined to assess whether CCO provides the vocabulary required to represent its seven modelling patterns, organised into five categories: agent and role, norm and regulation, temporal scoping, exception and condition, and resource allocation. For each CQ, two SPARQL queries are provided: a SPARQL ASK query verifying schema-level axioms against the CCO TBox, and a SPARQL SELECT query demonstrating how the question can be answered against instance data. 
+Twenty competency questions (CQs) were defined to assess whether CONR provides the vocabulary required to represent its seven modelling patterns, organised into five categories: agent and role, norm and regulation, temporal scoping, exception and condition, and resource allocation. For each CQ, two SPARQL queries are provided: a SPARQL ASK query verifying schema-level axioms against the CONR TBox, and a SPARQL SELECT query demonstrating how the question can be answered against instance data. 
+
+---
+
+### Representative competency questions from each category
+
+| Category | Competency Question | Key Classes | Key Properties |
+| --- | --- | --- | --- |
+| Agent and role | Which agents hold a regulatory authority role? | `Agent`, `RoleHolding`, `RegulatoryAuthorityRole` | `holdsRole`, `hasRole` |
+| Norm and regulation | What obligations specified by a given regulation apply to a given role? | `Regulation`, `Obligation`, `Role` | `specifiesNorm`, `appliesToRole` |
+| Temporal | Which regulations were valid during a given time period? | `Regulation` | `hasValidityStart`, `hasValidityEnd` |
+| Exception and condition | Which exceptions modify a given norm? | `Norm`, `Exception` | `hasException`, `modifiesNorm` |
+| Resource allocation | Which agents are allocated a given resource? | `Resource`, `Agent` | `allocatedTo` |
 
 ---
 
