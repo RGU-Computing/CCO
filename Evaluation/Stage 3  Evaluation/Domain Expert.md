@@ -1,6 +1,6 @@
 # CONR domain expert evaluation
 
-One domain expert with 20 years of experience in regulatory compliance reviewed the ontology. The workbook uses the earlier abbreviation CCO. The tables use the paper's current abbreviation, CONR, and preserve the `cco:` vocabulary prefix.
+One domain expert with 20 years of experience in regulatory compliance reviewed the ontology. 
 
 ## Table 1. Evaluation dimensions
 
