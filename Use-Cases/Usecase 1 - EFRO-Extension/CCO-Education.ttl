@@ -16,12 +16,12 @@
                                                     <file:///Users/umair/Desktop/ISWC-2026/Usecase/CCO-Education/imports/efro_module.owl> ;
                                         dc:creator "Umair Arshad" ;
                                         dc:date "2026" ;
-                                        dc:description "A domain-independent core ontology for modelling the regulatory structure of regulations across diverse compliance domains. It captures regulations, norms including obligations, permissions, and prohibitions, conditions, exceptions, actions, roles, agents, resources, and regulatory authority agents and roles. The ontology supports temporal modelling of norm applicability and role holding, while enabling domain-specific extensions for specialised compliance contexts."@en ;
+                                        dc:description "This module extends CONR for education funding. It aligns ten EFRO classes with CONR classes using rdfs:subClassOf and links thirteen education-specific role classes to corresponding EFRO classes using skos:closeMatch."@en ;
                                         <http://purl.org/dc/terms/contributor> "David Corsar" ,
                                                                                "Ikechukwu Nkisi-Orji" ;
                                         <http://purl.org/dc/terms/rights> "This ontology is licensed under the Creative Commons Attribution 4.0 International License (CC-BY 4.0)." ;
-                                        rdfs:label "CCO Education Extension"@en ;
-                                        owl:versionInfo "1.0" .
+                                        rdfs:label "CONR Education Funding Extension"@en ;
+                                        owl:versionInfo "1.1" .
 
 #################################################################
 #    Annotation properties
