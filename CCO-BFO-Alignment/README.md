@@ -1,11 +1,18 @@
-# CCO-BFO Alignment
+# CONR Alignment Module
 
-This ontology defines alignment mappings between the Core Compliance Ontology (CCO), the Basic Formal Ontology (BFO) as a foundational ontology, and related core ontologies such as the Normative Requirements Vocabulary (NRV). It also provides SKOS-based conceptual mappings to selected terms from LegalRuleML, LKIF, and FIBO.
+This module aligns selected CONR classes with classes in the Basic Formal
+Ontology (BFO) and the Normative Requirements Vocabulary (NRV) using
+`rdfs:subClassOf`. It also records conceptual correspondences with
+external vocabularies using SKOS mapping properties.
 
 ## Files
 
-- `CCO-BFO-Alignment.ttl, Alignment module that imports CCO and defines mapping axioms from CCO concepts to selected concepts in BFO, NRV, LegalRuleML, LKIF, and FIBO. It does not import or reproduce the full external ontologies.
+- [CCO-BFO-Alignment.ttl](./CCO-BFO-Alignment.ttl) contains the alignment axioms.
 
 ## Usage
 
-Open CCO-BFO-Alignment.ttl in Protégé. The module requires CCO (https://www.w3id.org/cco/cco) to be imported alongside this ontology. External ontology terms are referenced for alignment purposes only.
+Open `CCO-BFO-Alignment.ttl` in Protégé to inspect the mappings.
+The alignment module is separate from the CONR core, so the core
+ontology can also be used independently.
+
+[CONR ontology documentation](https://www.w3id.org/cco/cco)
