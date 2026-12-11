@@ -13,7 +13,8 @@ Two education funding use cases demonstrate how to extend CONR using selected te
 ## Documentation and archive
 
 - **Ontology documentation:** [https://www.w3id.org/cco/cco](https://www.w3id.org/cco/cco)
-- **Previous CCO release on Zenodo:** [10.5281/zenodo.20703107](https://doi.org/10.5281/zenodo.20703107)
+- - **Current CONR release on Zenodo:** [VERSION-DOI](https://doi.org/VERSION-DOI)
+- - **Previous CCO release on Zenodo:** [10.5281/zenodo.20703107](https://doi.org/10.5281/zenodo.20703107)
 - **Ontology licence:** Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ---
