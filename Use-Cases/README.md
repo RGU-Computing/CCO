@@ -8,6 +8,4 @@ This folder contains two education funding use cases: extending CONR using EFRO 
    This use case extends CONR by reusing selected EFRO classes and linking
    education-specific roles to the corresponding EFRO classes.
 
-2. [CONR-Guided Construction of Education Funding Ontologies](https://github.com/RGU-Computing/Synthesising-Regulatory-Ontologies).
-   This use case applies CONR as a shared schema and uses its modelling
-   patterns to construct education funding ontologies across four jurisdictions.
+2. **CONR-Guided Construction of Education Funding Ontologies.** This use case uses CONR as a shared schema and applies its modelling patterns to construct education funding ontologies across four jurisdictions. The code and generated ontologies are available in the [Synthesising Regulatory Ontologies repository](https://github.com/RGU-Computing/Synthesising-Regulatory-Ontologies).
