@@ -7,17 +7,20 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @base <https://www.w3id.org/cco/cco#> .
 
 <https://www.w3id.org/cco/cco> rdf:type owl:Ontology ;
-                              dc:creator "Umair Arshad" ;
-                              dc:date "2026" ;
-                              dc:description "A domain-independent core ontology for modelling regulatory compliance across diverse sectors. It captures the relationships between regulations, norms, including obligations, permissions, and prohibitions, exceptions, conditions, roles, agents, resources, and regulatory authority agents and roles. The ontology supports temporal modelling of norm applicability and role holding, while enabling domain-specific extensions for specialised compliance contexts."@en ;
-                              <http://purl.org/dc/terms/contributor> "David Corsar" ,
-                                                                     "Ikechukwu Nkisi-Orji" ;
-                              <http://purl.org/dc/terms/rights> "This ontology is licensed under the Creative Commons Attribution 4.0 International License (CC-BY 4.0). You are free to share and adapt this ontology, provided that you give appropriate credit. More details: https://creativecommons.org/licenses/by/4.0/" ;
-                              rdfs:label "Core Compliance Ontology (CCO)"@en ;
-                              owl:versionInfo "1.0" .
+                                dc:creator "Umair Arshad" ;
+                                dc:description "CONR is a lightweight OWL ontology for modelling the normative structure of regulations across compliance domains. It represents regulatory instruments, their issuing authorities, and the obligations, permissions, and prohibitions they specify."@en ;
+                                dc:title "CONR: A Core Compliance Ontology for Modelling the Normative Structure of Regulations"@en ;
+                                dcterms:abstract "CONR represents regulated actions, resources, roles, conditions, exceptions, and temporal scope. Two education funding use cases demonstrate how to extend CONR with selected EFRO terms and reuse its modelling patterns across four jurisdictions. The evaluation comprises schema verification using competency questions, domain expert review, and an LLM-assisted assessment across four compliance domains."@en ;
+                                dcterms:contributor "David Corsar" ,
+                                                    "Ikechukwu Nkisi-Orji" ;
+                                dcterms:issued "2026-05-08"^^xsd:date ;
+                                dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+                                dcterms:rights "CC-BY 4.0"@en ;
+                                owl:versionInfo "1.1" .
 
 #################################################################
 #    Annotation properties
@@ -35,12 +38,40 @@ dc:date rdf:type owl:AnnotationProperty .
 dc:description rdf:type owl:AnnotationProperty .
 
 
+###  http://purl.org/dc/elements/1.1/source
+dc:source rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+dc:title rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/abstract
+dcterms:abstract rdf:type owl:AnnotationProperty .
+
+
 ###  http://purl.org/dc/terms/contributor
-<http://purl.org/dc/terms/contributor> rdf:type owl:AnnotationProperty .
+dcterms:contributor rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/issued
+dcterms:issued rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+dcterms:license rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/dc/terms/rights
-<http://purl.org/dc/terms/rights> rdf:type owl:AnnotationProperty .
+dcterms:rights rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/source
+dcterms:source rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+dcterms:title rdf:type owl:AnnotationProperty .
 
 
 ###  http://www.w3.org/2004/02/skos/core#definition
