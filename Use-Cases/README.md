@@ -4,7 +4,7 @@ This folder contains two education funding use cases: extending CONR using EFRO 
 
 # CONR Use Cases
 
-1. [Extending CONR for Education Funding Using EFRO](./EFRO-Extension/).
+1. [Extending CONR for Education Funding Using EFRO](https://github.com/RGU-Computing/CCO/tree/main/Use-Cases/Usecase%201%20-%20EFRO-Extension).
    This use case extends CONR by reusing selected EFRO classes and linking
    education-specific roles to the corresponding EFRO classes.
 
