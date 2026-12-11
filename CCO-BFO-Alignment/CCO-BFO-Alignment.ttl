@@ -13,12 +13,12 @@
 								owl:imports <https://www.w3id.org/cco/cco> ;
                               dc:creator "Umair Arshad" ;
                               dc:date "2026" ;
-                              dc:description "Alignments between the Core Compliance Ontology and relevant concepts in the BFO Core and BFO Role ontologies, and the Normative Requirements Vocabulary."@en ;
-                              <http://purl.org/dc/terms/contributor> "David Corsar" ,
+                             dc:description "This module aligns selected CONR classes with BFO and NRV classes using rdfs:subClassOf. It uses skos:closeMatch for mappings to ODRL, LegalRuleML, and LKIF, and skos:exactMatch for the mapping to FIBO."@en ;
+							  <http://purl.org/dc/terms/contributor> "David Corsar" ,
                                                                      "Ikechukwu Nkisi-Orji" ;
                               <http://purl.org/dc/terms/rights> "This ontology is licensed under the Creative Commons Attribution 4.0 International License (CC-BY 4.0). You are free to share and adapt this ontology, provided that you give appropriate credit. More details: https://creativecommons.org/licenses/by/4.0/" ;
-                              rdfs:label "Core Compliance Ontology (CCO)"@en ;
-                              owl:versionInfo "1.0" .
+                              rdfs:label "CONR Alignment Module"@en ;
+                              owl:versionInfo "1.1" .
 
 
 
