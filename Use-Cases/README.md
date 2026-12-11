@@ -12,4 +12,4 @@ This folder contains two education funding use cases: extending CONR using EFRO 
 
  ![Four-phase workflow for constructing education funding ontologies with CONR](./usecase_2.png)
 
-*Figure. CONR-guided construction of education funding ontologies across four jurisdictions. The workflow covers preparation, retrieval, extraction and validation, and consolidation and evaluation.*
+*Figure 3. CONR-guided construction of education funding ontologies across four jurisdictions. The workflow covers preparation, retrieval, extraction and validation, and consolidation and evaluation.*
