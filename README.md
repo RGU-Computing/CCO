@@ -1,13 +1,20 @@
 # CONR: A Core Compliance Ontology for Modelling the Normative Structure of Regulations
 
-CONR, a domain- independent ontology that captures commonly occurring structural patterns found in existing compliance ontologies, including norms and their deontic types, prescribed actions, applicability conditions, exceptions, role-based applicability, and temporal scope. cco also models the agents and roles involved in issuing and complying with regulations. A two-stage evaluation strategy is used: first, competency question-based SPARQL verification checks that the required modelling patterns are present in the cco schema; second, an LLM-assisted cross-domain evaluation examines whether clause-level requirements from four compliance domains can be structurally represented using cco.
+CONR is a lightweight OWL ontology that captures recurring structural patterns in regulations, including norms and their deontic types, prescribed actions, applicability conditions, exceptions, role-based applicability, and temporal scope. It also models the agents and roles involved in issuing and complying with regulations. Previously released as CCO, CONR retains its existing ontology IRI and term identifiers.
 
-## Documentation
+Two education funding use cases demonstrate how to extend CONR using selected terms from the Education Funding Regulations Ontology (EFRO) and how to reuse its schema and modelling patterns to construct ontologies from regulations in four jurisdictions.
 
-Full ontology documentation is available at:
-**https://www.w3id.org/cco/cco**
+## Evaluation
 
-The ontology is archived on Zenodo with a persistent DOI: [10.5281/zenodo.20703107](https://doi.org/10.5281/zenodo.20703107)
+1. **Schema verification.** SPARQL queries checked whether the CONR schema contained the classes, properties, and axioms required by 20 design competency questions. All 20 checks passed.
+2. **Domain expert review.** A compliance expert reviewed CONR's concepts, definitions, and relationships. The feedback informed minor refinements to the ontology.
+3. **Cross-domain evaluation.** An LLM assessed whether CONR could represent the information needed to answer 1,587 schema-guided competency questions across education funding, finance, healthcare, and data protection. A human reviewer checked a sample of the judgements against the source text. For a subset of questions judged supported, we validated generated RDF instance graphs with SHACL and queried them using SPARQL.
+
+## Documentation and archive
+
+- **Ontology documentation:** [https://www.w3id.org/cco/cco](https://www.w3id.org/cco/cco)
+- **Previous CCO release on Zenodo:** [10.5281/zenodo.20703107](https://doi.org/10.5281/zenodo.20703107)
+- **Ontology licence:** Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ---
 ## CONR Statistics
