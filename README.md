@@ -237,8 +237,8 @@ One domain expert with 20 years of experience in regulatory compliance reviewed 
 ---
 
 ## License
-LICENSE.md    # Creative Commons Attribution 4.0 International licence
 
+This ontology is licensed under the [Creative Commons Attribution 4.0 International License](./LICENSE.md).
 ---
 
 ## Citation
