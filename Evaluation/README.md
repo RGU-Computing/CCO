@@ -22,8 +22,8 @@ Qwen3-235B-A22B generated CQs from regulatory provisions using the CONR schema a
 
 Human review covered two tasks:
 
-- **CQ quality:** Of 159 CQs reviewed, 110 (69.2%) matched their supplied source excerpts, and 136 (85.5%) had CONR class and property assignments that matched the question.
-- **Support judgements:** A reviewer checked 240 model judgements against the source text. The reviewer judged 210 CQs (87.5%) supported and agreed with the model on 214 cases (89.2%).
+Of 159 CQs reviewed, 110 (69.2%) matched their supplied source excerpts, and 136 (85.5%) had CONR class and property assignments that matched the question.
+ A reviewer checked 240 model judgements against the source text. The reviewer judged 210 CQs (87.5%) supported and agreed with the model on 214 cases (89.2%).
 
 ### Step 2: ABox Generation and Structural Validation
 
