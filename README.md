@@ -177,7 +177,12 @@ This ontology is licensed under the Creative Commons Attribution 4.0 Internation
 ## Citation
 
 ```
-Arshad, U., Corsar, D., Nkisi-Orji, I.: cco: A Core Compliance 
-Ontology for Modelling the Normative Structure of Regulations. 
-Available at: https://github.com/RGU-Computing/cco
+@misc{arshad2026conr,
+  title   = {{CONR}: A Core Compliance Ontology for Modelling the Normative Structure of Regulations},
+  author  = {Arshad, Umair},
+  year    = {2026},
+  doi     = {10.5281/zenodo.25130806},
+  url     = {https://doi.org/10.5281/zenodo.25130806},
+  note    = {Version 1.1. Lightweight OWL ontology for modelling the normative structure of regulations. CC BY 4.0.}
+}
 ```
