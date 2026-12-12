@@ -141,18 +141,31 @@ Related Ontologies Comparison.md          # cco comparison with existing ontolog
 ```
 ---
 
-
 ## Evaluation
 
-cco was evaluated through a two-stage strategy:
+We evaluated CONR in three stages.
 
-**Stage 1: Competency Question-Based SPARQL Verification**
+### Stage 1: Competency Question-Based SPARQL Verification
 
-Twenty competency questions (CQs) were defined to assess whether cco provides the vocabulary required to represent its seven modelling patterns, organised into five categories: agent and role, norm and regulation, temporal scoping, exception and condition, and resource allocation. For each CQ, two SPARQL queries are provided: a SPARQL ASK query verifying schema-level axioms against the cco TBox, and a SPARQL SELECT query demonstrating how the question can be answered against instance data. The full set of CQs and queries is available in `Evaluation/Stage 1 Evaluation/CQ Based SPARQL Verification.md`.
+We formulated 20 design competency questions (CQs) based on CONR's seven modelling patterns. For each CQ, a SPARQL `ASK` query checks whether the schema contains the required classes, properties, and axioms. A corresponding `SELECT` query illustrates how to retrieve an answer from instance data. All 20 schema checks passed.
 
-**Stage 2: LLM-Assisted Cross-Domain Evaluation**
+[Stage 1: Design CQs and SPARQL queries](./Evaluation/Stage%201%20Evaluation/)
 
-An LLM-assisted cross-domain evaluation was conducted across four compliance domains (education funding, finance, healthcare, data protection). Of 1,587 generated competency questions, 1,556 (98.1%) were assessed as supported by cco. A 10% sample of 156 CQs was further validated: 154 (98.7%) passed SHACL validation and 142 (91.0%) returned a non-empty SPARQL result.
+### Stage 2: Domain Expert Evaluation
+
+One domain expert with 20 years of experience in regulatory compliance reviewed CONR's concepts, definitions, and relationships. The expert rated 23 of 24 assessment statements across six dimensions, with a mean rating of 4.70 out of 5. Following the review, we revised three class definitions and added two alternative labels in a separate expert-refined copy of the ontology.
+
+[Stage 2: Expert assessment, results, and refined ontology](./Evaluation/Stage%202%20Evaluation/)
+
+### Stage 3: LLM-Assisted Cross-Domain Evaluation
+
+**Step 1. CQ generation and CONR evaluation.** Qwen3-235B-A22B generated schema-guided CQs from one document in each of four domains: education funding, finance, healthcare, and data protection. DeepSeek-V3.1 judged that CONR could represent the information needed to answer 1,556 of the 1,587 generated CQs (98.1%). A reviewer checked 159 generated CQs for agreement with their source excerpts and the relevance of their assigned schema terms. A separate human review of 240 sampled support judgements found agreement with DeepSeek-V3.1 in 214 cases (89.2%).
+
+[Step 1: CQ generation and assessment results](./Evaluation/Stage%203%20Evaluation/Step%201/)
+
+**Step 2. ABox generation and structural validation.** We sampled 156 CQs from those judged supported in Step 1. For each sampled CQ, DeepSeek-V3 generated an RDF instance graph (ABox) and a SPARQL query. Of the 156 ABoxes, 154 (98.7%) passed the SHACL checks. Of the 156 queries, 142 (91.0%) retrieved at least one matching result from the corresponding ABox.
+
+[Step 2: Generated ABoxes, SHACL shapes, queries, and results](./Evaluation/Stage%203%20Evaluation/Step%202/)
 
 ---
 
@@ -179,7 +192,7 @@ This ontology is licensed under the Creative Commons Attribution 4.0 Internation
 ```
 @misc{arshad2026conr,
   title   = {{CONR}: A Core Compliance Ontology for Modelling the Normative Structure of Regulations},
-  author  = {Arshad, Umair},
+  author  = {Arshad, Umair and Corsar, David and Nkisi-Orji, Ikechukwu},
   year    = {2026},
   doi     = {10.5281/zenodo.25130806},
   url     = {https://doi.org/10.5281/zenodo.25130806},
