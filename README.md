@@ -4,12 +4,13 @@ CONR is a lightweight OWL ontology that captures recurring structural patterns i
 
 ## What's new in v1.1
 
-- **Name and identifiers.** We changed the abbreviation from CCO to CONR to avoid confusion with the Common Core Ontologies. Because the name change did not alter the conceptual model, we retained the ontology IRI `https://www.w3id.org/cco/cco`, the namespace IRI `https://www.w3id.org/cco/cco#`, and the `cco:` prefix.
-- **Evaluated ontology.** The [v1.0 ontology file](https://github.com/RGU-Computing/CCO/blob/v1.0/CCO/CCO.ttl) preserves the version used in the reported evaluation. The [current core file](./CCO/CCO.ttl) uses the updated CONR metadata.
-- **Expert-refined ontology.** Added `CONR-expert-refined.ttl` (ontology version 1.1) alongside the domain expert evaluation. Following the review, we revised the definitions of `cco:Agent`, `cco:RoleHolding`, and `cco:Resource` and added alternative labels for `cco:RoleHolding` and `cco:Permission`.
-- **Evaluation documentation.** Updated the documentation for all three stages: competency question-based schema verification, domain expert evaluation, and LLM-assisted cross-domain evaluation.
-- **Use cases.** Added a second use case showing how CONR and its modelling patterns guide the construction of education funding ontologies across four jurisdictions.
-- **BFO alignment.** Removed the subclass mapping from `cco:RoleHolding` to BFO process in the alignment module.
+| Item | [CCO v1.0](https://github.com/RGU-Computing/CCO/tree/v1.0) | [CONR v1.1](https://github.com/RGU-Computing/CCO/tree/v1.1) |
+| --- | --- | --- |
+| Ontology name | Used the abbreviation CCO. | Adopted CONR to avoid confusion with the Common Core Ontologies. The rename preserves the conceptual model, ontology IRI, namespace, and `cco:` prefix. |
+| Evaluation | Two stages: (1) competency question-based schema verification and (2) LLM-assisted cross-domain evaluation. | Three stages: (1) competency question-based schema verification, (2) domain expert evaluation, and (3) LLM-assisted cross-domain evaluation. |
+| Ontology files | The [v1.0 core ontology](https://github.com/RGU-Computing/CCO/blob/v1.0/CCO/CCO.ttl) records the version used for evaluation. | The [core ontology](./CCO/CCO.ttl) carries the updated CONR metadata. A separate file, `CONR-expert-refined.ttl`, records the post-review changes to three class definitions and two alternative labels. |
+| Education funding use cases | Demonstrated how to extend the core ontology using selected EFRO terms. | Added a second use case showing how CONR and its modelling patterns guide ontology construction from education funding regulations across four jurisdictions. |
+| BFO alignment | Included a subclass mapping from `cco:RoleHolding` to BFO process. | Removed this mapping from the alignment module. |
 
 
 ## Documentation and archive
