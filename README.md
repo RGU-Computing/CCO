@@ -20,7 +20,7 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 
 ## What's new in v1.1
 
-| Item | [CCO v1.0](https://github.com/RGU-Computing/CCO/tree/v1.0) | [CONR v1.1](https://github.com/RGU-Computing/CCO/tree/v1.1) |
+| Item | [CCO v1.0](https://github.com/RGU-Computing/CCO/tree/v1.0) | [CONR v1.1]. Current repository](https://github.com/RGU-Computing/CCO/tree/main) |
 | --- | --- | --- |
 | Ontology name | Used the abbreviation CCO. | Adopted CONR to avoid confusion with the Common Core Ontologies. The rename preserves the conceptual model, ontology IRI, namespace, and `cco:` prefix. |
 | Evaluation | Two stages: (1) competency question-based schema verification and (2) LLM-assisted cross-domain evaluation. | Three stages: (1) competency question-based schema verification, (2) domain expert evaluation, and (3) LLM-assisted cross-domain evaluation. |
