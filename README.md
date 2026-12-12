@@ -14,6 +14,7 @@ CONR is a lightweight OWL ontology that captures recurring structural patterns i
 
 ## Documentation and archive
 
+- **CONR ontology (Turtle):** [CCO/CCO.ttl](./CCO/CCO.ttl)
 - **Ontology documentation:** [https://www.w3id.org/cco/cco](https://www.w3id.org/cco/cco)
 - - **Current CONR release on Zenodo:** [VERSION-DOI](https://doi.org/VERSION-DOI)
 - - **Previous CCO release on Zenodo:** [10.5281/zenodo.20703107](https://doi.org/10.5281/zenodo.20703107)
