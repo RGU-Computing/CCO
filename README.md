@@ -2,13 +2,15 @@
 
 CONR is a lightweight OWL ontology that captures recurring structural patterns in regulations, including norms and their deontic types, prescribed actions, applicability conditions, exceptions, role-based applicability, and temporal scope. It also models the agents and roles involved in issuing and complying with regulations. Previously released as CCO, CONR retains its existing ontology IRI and term identifiers.
 
-Two education funding use cases demonstrate how to extend CONR using selected terms from the Education Funding Regulations Ontology (EFRO) and how to reuse its schema and modelling patterns to construct ontologies from regulations in four jurisdictions.
+## What's new in v1.1
 
-## Evaluation
+- **Name and identifiers.** We changed the abbreviation from CCO to CONR to avoid confusion with the Common Core Ontologies. Because the name change did not alter the conceptual model, we retained the ontology IRI `https://www.w3id.org/cco/cco`, the namespace IRI `https://www.w3id.org/cco/cco#`, and the `cco:` prefix.
+- **Evaluated ontology.** The [v1.0 ontology file](https://github.com/RGU-Computing/CCO/blob/v1.0/CCO/CCO.ttl) preserves the version used in the reported evaluation. The [current core file](./CCO/CCO.ttl) uses the updated CONR metadata.
+- **Expert-refined ontology.** Added `CONR-expert-refined.ttl` (ontology version 1.1) alongside the domain expert evaluation. Following the review, we revised the definitions of `cco:Agent`, `cco:RoleHolding`, and `cco:Resource` and added alternative labels for `cco:RoleHolding` and `cco:Permission`.
+- **Evaluation documentation.** Updated the documentation for all three stages: competency question-based schema verification, domain expert evaluation, and LLM-assisted cross-domain evaluation.
+- **Use cases.** Added a second use case showing how CONR and its modelling patterns guide the construction of education funding ontologies across four jurisdictions.
+- **BFO alignment.** Removed the subclass mapping from `cco:RoleHolding` to BFO process in the alignment module.
 
-1. **Schema verification.** SPARQL queries checked whether the CONR schema contained the classes, properties, and axioms required by 20 design competency questions. All 20 checks passed.
-2. **Domain expert review.** A compliance expert reviewed CONR's concepts, definitions, and relationships. The feedback informed minor refinements to the ontology.
-3. **Cross-domain evaluation.** An LLM assessed whether CONR could represent the information needed to answer 1,587 schema-guided competency questions across education funding, finance, healthcare, and data protection. A human reviewer checked a sample of the judgements against the source text. For a subset of questions judged supported, we validated generated RDF instance graphs with SHACL and queried them using SPARQL.
 
 ## Documentation and archive
 
