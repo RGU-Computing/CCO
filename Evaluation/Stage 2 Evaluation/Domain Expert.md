@@ -40,13 +40,12 @@ These means use the completed ratings in each detailed review. The workbook repo
 
 The property review covered object and datatype properties. The expert left the ratings for `cco:regulates` blank.
 
-## Table 4. Expert feedback and resulting revisions
+## Table 4. Selected expert feedback, revisions and modelling decisions
 
 | Element | Expert feedback (summarised) | Revision or modelling decision |
 | --- | --- | --- |
-| `cco:Agent` |  *agent* commonly refers to a person or legal entity acting on behalf of another party. | Clarified the broader regulatory meaning in the class definition. |
-| `cco:RoleHolding` | *Holding* could suggest a holding company in corporate law. | Clarified the time-bounded association between an agent and a role and added *Role Assignment* as a `skos:altLabel`. |
-| `cco:Permission` | The expert preferred *authorisation* in a legal context. | Retained the deontic class and added *Authorisation* as a `skos:altLabel`. |
-| `cco:Resource` | The expert suggested explicitly including financial assets. | Added financial assets to the definition of a resource. |
-| Temporal modelling | The expert distinguished between a period allowed for completing an action and a specific deadline for completing it. | Retained the existing definition. The property records the date on which a norm ceases to apply. |
-
+| `cco:Agent` | In transfer pricing, an agent acts on behalf of another party. | Clarified that an agent may act on its own behalf or on behalf of another party. |
+| `cco:RoleHolding` | In corporate law, *holding* could suggest a holding company. | Reworded the definition of the time-bounded association between an agent and a role. Added *Role Assignment* as a `skos:altLabel`. |
+| `cco:Permission` | The expert preferred the term *authorisation* in a legal context. | Added *Authorisation* as a `skos:altLabel`. |
+| `cco:Resource` | The expert suggested explicitly including financial assets. | Added financial assets to the class definition. |
+| `cco:hasApplicabilityEnd` | The expert distinguished between a period allowed for an action and a specific deadline. | Retained the existing definition. This property records the date on which a norm ceases to apply. |
