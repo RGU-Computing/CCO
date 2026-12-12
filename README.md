@@ -198,11 +198,13 @@ We used CONR as a shared schema and drew on its modelling patterns to construct 
 
 The workflow then deduplicates and clusters classes within each jurisdiction, aligns related classes across jurisdictions, and constructs a domain regulatory ontology of shared classes. Finally, it merges the four jurisdiction-specific ontologies with CONR, the domain regulatory ontology, and the cross-jurisdiction mappings to form a unified education funding ontology. OWL RL reasoning derives additional type and subclass statements in the merged graph.
 
-![Four-phase workflow for constructing education funding ontologies with CONR](./Use-Cases/usecase_2.png)
+<div align="center">
+  <img src="./Use-Cases/usecase_2.png" width="600" alt="Four-phase workflow for constructing education funding ontologies with CONR"/>
+</div>
 
 *Figure 4. CONR-guided construction of education funding ontologies across four jurisdictions. The four phases are (1) preparation, (2) retrieval, (3) extraction and validation, and (4) consolidation and evaluation.*
 
-**[Ontology construction workflow, code, and generated ontologies](https://github.com/RGU-Computing/Synthesising-Regulatory-Ontologies)**
+[Ontology construction workflow, code, and generated ontologies](https://github.com/RGU-Computing/Synthesising-Regulatory-Ontologies)
 
 ---
 
