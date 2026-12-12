@@ -64,7 +64,23 @@ The table summarises the [CONR core ontology](./CCO/CCO.ttl).
 
 ---
 
-### CONR Layered Architecture
+## Modelling Patterns
+
+CONR uses seven modelling patterns to represent recurring structures in regulations.
+
+1. **Temporal scope.** Distinguishes a regulation’s validity period from a norm’s applicability period. Norm applicability dates are optional.
+2. **Agent-Role-Obligation.** A query can check whether an agent holds a role specified by an obligation on a given date and whether that date falls within the obligation’s recorded applicability period. Determining whether the obligation applies also requires considering any conditions and exceptions.
+3. **Deontic classification.** Represents obligations, permissions, and prohibitions as mutually disjoint subclasses of `cco:Norm`.
+4. **Regulation and norm.** Links a regulation to the norms it specifies through `cco:specifiesNorm`. The `cco:supersedes` property relates a regulation to an earlier regulation it replaces.
+5. **Role-based applicability and role holding.** Links a norm to a role through `cco:appliesToRole`. A `cco:RoleHolding` instance records which role an agent holds, with a required start date and an optional end date.
+6. **Actions and resources.** Links a norm to the action it governs and to the resource affected. The action description can retain the wording of the source provision.
+7. **Conditions and exceptions.** Represents the conditions under which a norm applies and the exceptions that modify its applicability or force. An exception can have its own condition.
+
+[View the seven CONR modelling patterns](./Ontology%20Design%20Pattern/Design%20Patterns.md)
+
+---
+
+## CONR Layered Architecture
 
 As Figure 2 illustrates, CONR is a general model that can be specialised for compliance domains such as education, data protection, healthcare, and finance. These domain-level extensions can be further specialised to represent a particular regulatory context, such as a specific education funding regulation. This repository includes the CONR extension for education funding.
 
@@ -76,7 +92,7 @@ As Figure 2 illustrates, CONR is a general model that can be specialised for com
 
 ---
 
-### Modelling Example
+## Modelling Example
 
 Here we illustrate instantiation of CONR using GDPR Article [gdprinfo_art33_2016], paragraphs 1 and 2. This regulation covers the data controller notifying a competent supervisory authority after a personal data breach within a 72-hour period, the exception where the breach is unlikely to create risk for natural persons, the need to provide reasons for delayed notification, and processor notification to the controller. In CONR, GDPR is represented as a `cco:Regulation`, with its validity start date aligned to its application date, 25 May 2018. Each clause-level requirement is represented as a `cco:Norm` specified by the regulation. The figure below illustrates this instantiation.
 
