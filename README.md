@@ -1,5 +1,4 @@
 # CONR: A Core Compliance Ontology for Modelling the Normative Structure of Regulations
-> **Latest README:** [View the current CONR README on main](https://github.com/RGU-Computing/CCO/blob/main/README.md)<br>
 [![Release v1.1](https://img.shields.io/badge/Release-v1.1-blue)](https://github.com/RGU-Computing/CCO/releases/tag/v1.1)
 [![Zenodo DOI for CONR v1.1](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.25130806-blue)](https://doi.org/10.5281/zenodo.25130806)
 [![Ontology: OWL](https://img.shields.io/badge/Ontology-OWL-orange)](./CCO/CCO.ttl)
