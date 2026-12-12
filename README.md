@@ -11,7 +11,6 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 > **Ontology IRI:** `https://www.w3id.org/cco/cco`<br>
 > **Namespace:** `https://www.w3id.org/cco/cco#`<br>
 > **Preferred prefix:** `cco:`<br>
-> **GitHub releases:** [CONR v1.1](https://github.com/RGU-Computing/CCO/releases/tag/v1.1) · [CCO v1.0](https://github.com/RGU-Computing/CCO/releases/tag/v1.0)<br>
 > **Zenodo archives:** [CONR v1.1](https://doi.org/10.5281/zenodo.25130806) (current) · [CCO v1.0](https://doi.org/10.5281/zenodo.20703108) (previous)<br>
 > **Documentation:** [Ontology documentation](https://www.w3id.org/cco/cco) · [What's new in v1.1](#whats-new-in-v11)
 
@@ -20,7 +19,7 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 
 ## What's new in v1.1
 
-| Item | [CCO v1.0](https://github.com/RGU-Computing/CCO/tree/v1.0) | [CONR v1.1]. Current repository](https://github.com/RGU-Computing/CCO/tree/main) |
+| Item | [CCO v1.0](https://github.com/RGU-Computing/CCO/tree/v1.0) | CONR v1.1 · [Current repository](https://github.com/RGU-Computing/CCO/tree/main) |
 | --- | --- | --- |
 | Ontology name | Used the abbreviation CCO. | Adopted CONR to avoid confusion with the Common Core Ontologies. The rename preserves the conceptual model, ontology IRI, namespace, and `cco:` prefix. |
 | Evaluation | Two stages: (1) competency question-based schema verification and (2) LLM-assisted cross-domain evaluation. | Three stages: (1) competency question-based schema verification, (2) domain expert evaluation, and (3) LLM-assisted cross-domain evaluation. |
