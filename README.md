@@ -17,6 +17,19 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 
 ---
 
+## Table of Contents
+
+- [What's new in v1.1](#whats-new-in-v11)
+- [CONR Statistics](#conr-statistics)
+- [Modelling Patterns](#modelling-patterns)
+  - [Related Ontologies](#related-ontologies)
+- [Use Cases](#use-cases)
+  - [Use Case 1: Extending CONR for Education Funding Using EFRO](#use-case-1-extending-conr-for-education-funding-using-efro)
+  - [Use Case 2: CONR-Guided Construction of Education Funding Ontologies](#use-case-2-conr-guided-construction-of-education-funding-ontologies)
+- [Evaluation](#evaluation)
+- [Citation](#citation)
+
+---
 
 ## What's new in v1.1
 
@@ -80,6 +93,14 @@ CONR uses seven modelling patterns to represent recurring structures in regulati
 
 ---
 
+### Related Ontologies Comparison
+
+We reviewed seven legal and compliance resources to identify recurring structures that informed CONR’s modelling patterns. The comparison shows which of the nine selected modelling features each resource covers.
+
+[View the comparison of related ontologies](./Related%20ontologies%20Comparison.md)
+
+---
+
 ## CONR Layered Architecture
 
 As Figure 2 illustrates, CONR is a general model that can be specialised for compliance domains such as education, data protection, healthcare, and finance. These domain-level extensions can be further specialised to represent a particular regulatory context, such as a specific education funding regulation. This repository includes the CONR extension for education funding.
@@ -94,11 +115,13 @@ As Figure 2 illustrates, CONR is a general model that can be specialised for com
 
 ## Modelling Example
 
-Here we illustrate instantiation of CONR using GDPR Article [gdprinfo_art33_2016], paragraphs 1 and 2. This regulation covers the data controller notifying a competent supervisory authority after a personal data breach within a 72-hour period, the exception where the breach is unlikely to create risk for natural persons, the need to provide reasons for delayed notification, and processor notification to the controller. In CONR, GDPR is represented as a `cco:Regulation`, with its validity start date aligned to its application date, 25 May 2018. Each clause-level requirement is represented as a `cco:Norm` specified by the regulation. The figure below illustrates this instantiation.
+
+
+Here we illustrate the instantiation of CONR using paragraphs 1 and 2 of [GDPR Article 33](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33). This regulation covers the data controller notifying a competent supervisory authority after a personal data breach within a 72-hour period, the exception where the breach is unlikely to create risk for natural persons, the need to provide reasons for delayed notification, and processor notification to the controller. In CONR, GDPR is represented as a `cco:Regulation`, with its validity start date aligned to its application date, 25 May 2018. Each clause-level requirement is represented as a `cco:Norm` specified by the regulation. The figure below illustrates this instantiation.
 
 Here we illustrate instantiation of CONR using GDPR Article 33. The controller notification requirement is instantiated as a `cco:Obligation` linked to the GDPR via `cco:specifiesNorm`. It is scoped to the *controller* role using `cco:appliesToRole`. The required behaviour is represented as a `cco:Action` linked through `cco:hasAction`, with the expression from the source text. The notification object is represented as a `cco:Resource` linked via `cco:hasObject`. The 72-hour timing constraint is represented as a `cco:Condition` linked via `cco:appliesUnder`. The exemption is represented as a `cco:Exception` linked through `cco:hasException` and `cco:modifiesNorm`, with its applicability captured by a related `cco:Condition` through `cco:hasCondition`.
 
-CONR instantiation of selected requirements from GDPR Article 33 [gdprinfo_art33_2016]. Nodes represent CONR individuals, with their types shown in brackets. Literal text values represent datatype values. Italic labels denote CONR properties. Dashed arrows denote `cco:modifiesNorm` links from exceptions to the norms they modify.
+CONR instantiation of selected requirements from GDPR Article 33 [GDPR Article 33](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#art_33). Nodes represent CONR individuals, with their types shown in brackets. Literal text values represent datatype values. Italic labels denote CONR properties. Dashed arrows denote `cco:modifiesNorm` links from exceptions to the norms they modify.
 
 This example draws on all seven modelling patterns: the regulation and norm pattern to link GDPR to its norms, deontic classification to type the obligations, role-based applicability to scope norms to controller and processor roles, actions and resources to represent regulated behaviour and targets, conditions and exceptions to capture the 72-hour constraint and the risk exemption, and temporal scope to record the regulation's validity start date. Assessing whether the conditions hold in a specific incident requires incident-specific data and is outside the scope of CONR.
 
@@ -112,65 +135,11 @@ This example draws on all seven modelling patterns: the regulation and norm patt
 
 ---
 
-## Repository Structure
-
-```
-cco/
-  cco.ttl                      # The core cco ontology in OWL/Turtle format, defining all classes, properties, and axioms
-cco-BFO-Alignment/
-  cco-BFO-Alignment.ttl        # Alignment ontology that imports cco and defines alignments between cco concepts and BFO and NRV.
-                               # Requires cco to be imported alongside this ontology.
-  README.md
-
-cco-Education-Usecase/
-  cco-Education.ttl             # The cco education domain extension, defining education-specific role classes and alignments to EFRO
-  cco_V1.ttl                   # Local copy of the core cco ontology used as a dependency in the education extension
-  catalog-v001.xml              # Ontology catalog file mapping imported IRIs to local file paths for the education extension
-  imports/
-    efro_module.owl             # A selected extract of EFRO classes used for alignment
-  README.md
-
-Evaluation/
-  Stage 1 Evaluation/
-    CQ Based SPARQL Verification.md  # The 20 competency questions and corresponding SPARQL ASK and SELECT queries
-  Stage 2 Evaluation/
-    Step 1/
-      LLM generated CQs/       # Generated competency questions per domain
-      dataset/                 # Regulatory documents used for CQ generation
-      CQs Evaluation.csv       # LLM assessment results CQs
-      Generation.ipynb         # CQ generation pipeline notebook
-      Human_Evaluation.csv     # Human reviewer evaluation results for a stratified random sample of 240 CQs
-      README.md
-    Step 2/
-      abox-sparql results/     # Generated ABox instance data (TTL) and SPARQL queries for each evaluated provision
-      ABox and Sparql generation and evaluation.ipynb  # ABox generation and SPARQL evaluation notebook
-      cco_shapes.ttl           # SHACL shapes file for validating ABox instances against cco
-      validation_results.csv   # Results of SHACL validation and SPARQL evaluation across all competency questions
-      README.md
-
-Ontology Design Pattern/
-  design-patterns.md            # cco modelling patterns
-
-docs/                           # WIDOCO-generated ontology documentation
-  index-en.html                 # Main documentation page
-  index.html                    # Redirect to index-en.html
-  figures/
-    cco-model.png               # cco conceptual model diagram (Figure 1)
-    cco-layering.png            # cco layered architecture diagram (Figure 2)
-    gdpr-example.png            # GDPR Article 33 instantiation diagram (Figure 3)
-
-LICENSE.md                      # CC-BY 4.0 licence
-README.md                       # This file
-Related Ontologies Comparison.md          # cco comparison with existing ontologies
-
-```
----
-
 ## Use Cases
 
 We demonstrate two uses of CONR in education funding: extending the core ontology with an existing domain vocabulary and using the core schema and its modelling patterns to construct ontologies from regulatory documents.
 
-### Use Case 1: Extending CONR with EFRO
+### Use Case 1: Extending CONR for Education Funding Using EFRO
 
 The CONR education extension uses subclass axioms to align selected classes from the Educational Funding Regulations Ontology (EFRO) with CONR classes. For example, `efro:FundingCondition` is a subclass of `cco:Condition`. The extension also defines 13 education-specific roles and links each to a corresponding EFRO concept through `skos:closeMatch`. For example, `edu:StudentRole` is a subclass of `cco:Role` and links to `efro:Student` through `skos:closeMatch`.
 
@@ -209,11 +178,6 @@ One domain expert with 20 years of experience in regulatory compliance reviewed 
 **Step 2. ABox generation and structural validation.** We sampled 156 CQs from those judged supported in Step 1. For each sampled CQ, DeepSeek-V3 generated an RDF instance graph (ABox) and a SPARQL query. Of the 156 ABoxes, 154 (98.7%) passed the SHACL checks. Of the 156 queries, 142 (91.0%) retrieved at least one matching result from the corresponding ABox.
 
 [Step 2: Generated ABoxes, SHACL shapes, queries, and results](./Evaluation/Stage%203%20Evaluation/Step%202/)
-
----
-
-## Domain Extension
-A lightweight education domain extension is provided in `cco-Education-Usecase/`, demonstrating how cco can be extended. EFRO classes are aligned to cco via `rdfs:subClassOf` and education-specific role classes are defined as subclasses of `cco:Role`.
 
 ---
 
