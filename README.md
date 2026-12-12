@@ -194,10 +194,15 @@ The CONR education extension uses subclass axioms to align selected classes from
 
 ### Use Case 2: CONR-Guided Construction of Education Funding Ontologies
 
-We used CONR as a shared schema and drew on its modelling patterns to construct education funding ontologies from regulatory documents in the United Kingdom, the United States, Canada, and Australia. The workflow retrieves relevant schema terms and patterns for each selected provision, generates RDF fragments, and validates them with SHACL. It then consolidates classes within each jurisdiction and aligns related classes across jurisdictions.
+We used CONR as a shared schema and drew on its modelling patterns to construct education funding ontologies from regulatory documents in the United Kingdom, the United States, Canada, and Australia. For each selected provision, the workflow retrieves relevant CONR schema terms and modelling patterns, uses them to generate an RDF fragment, and validates the fragment with SHACL.
+
+The workflow then deduplicates and clusters classes within each jurisdiction, aligns related classes across jurisdictions, and constructs a domain regulatory ontology of shared classes. Finally, it merges the four jurisdiction-specific ontologies with CONR, the domain regulatory ontology, and the cross-jurisdiction mappings to form a unified education funding ontology. OWL RL reasoning derives additional type and subclass statements in the merged graph.
+
+![Four-phase workflow for constructing education funding ontologies with CONR](./Use-Cases/usecase_2.png)
+
+*Figure 4. CONR-guided construction of education funding ontologies across four jurisdictions. The four phases are (1) preparation, (2) retrieval, (3) extraction and validation, and (4) consolidation and evaluation.*
 
 [Ontology construction workflow, code, and generated ontologies](https://github.com/RGU-Computing/Synthesising-Regulatory-Ontologies)
-
 ---
 
 ## Evaluation
@@ -239,6 +244,7 @@ One domain expert with 20 years of experience in regulatory compliance reviewed 
 ## License
 
 This ontology is licensed under the [Creative Commons Attribution 4.0 International License](./LICENSE.md).
+
 ---
 
 ## Citation
