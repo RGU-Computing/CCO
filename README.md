@@ -61,7 +61,7 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 
 ### CONR Layered Architecture
 <div align="center">
-<img src="docs/figures/cco-layers.png" width="600" alt="cco Conceptual Model"/>
+<img src="docs/figures/CONR-layering.png" width="600" alt="cco Conceptual Model"/>
 </div>
 
 
@@ -164,9 +164,8 @@ A lightweight education domain extension is provided in `cco-Education-Usecase/`
 ## Version
 | Version | Date | DOI |
 |---|---|---|
-| 1.0 | May 2026 | 10.5281/zenodo.20703108 |
-|---|---|---|
-| 1.1 | Dec 2026 | 10.5281/zenodo.25130806 |
+| 1.0 | May 2026 | [10.5281/zenodo.20703108 ](https://zenodo.org/records/20703108)|
+| 1.1 | Dec 2026 | [10.5281/zenodo.25130806](https://zenodo.org/records/25130806) |
 
 ---
 
