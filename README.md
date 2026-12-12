@@ -17,19 +17,6 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 
 ---
 
-## Table of Contents
-
-- [What's new in v1.1](#whats-new-in-v11)
-- [CONR Statistics](#conr-statistics)
-- [Modelling Patterns](#modelling-patterns)
-  - [Related Ontologies](#related-ontologies)
-- [Use Cases](#use-cases)
-  - [Use Case 1: Extending CONR for Education Funding Using EFRO](#use-case-1-extending-conr-for-education-funding-using-efro)
-  - [Use Case 2: CONR-Guided Construction of Education Funding Ontologies](#use-case-2-conr-guided-construction-of-education-funding-ontologies)
-- [Evaluation](#evaluation)
-- [Citation](#citation)
-
----
 
 ## What's new in v1.1
 
