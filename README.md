@@ -158,7 +158,7 @@ We demonstrate two uses of CONR in education funding: extending the core ontolog
 
 The CONR education extension uses subclass axioms to align selected classes from the Educational Funding Regulations Ontology (EFRO) with CONR classes. For example, `efro:FundingCondition` is a subclass of `cco:Condition`. The extension also defines 13 education-specific roles and links each to a corresponding EFRO concept through `skos:closeMatch`. For example, `edu:StudentRole` is a subclass of `cco:Role` and links to `efro:Student` through `skos:closeMatch`.
 
-[EFRO ontology IRI](http://www.w3id.org/efro/efro) · [EFRO documentation](https://rgu-computing.github.io/EFRO/EFRO/docs/index-en.html) · [CONR education extension and EFRO alignments](./Use-Cases/Usecase%201%20-%20EFRO-Extension/)
+[EFRO documentation](https://rgu-computing.github.io/EFRO/EFRO/docs/index-en.html) · [EFRO paper](https://rgu-repository.worktribe.com/output/3656160/efro-an-ontology-for-education-funding-regulations) · [CONR education extension and EFRO alignments](./Use-Cases/Usecase%201%20-%20EFRO-Extension/)
 
 ### Use Case 2: CONR-Guided Construction of Education Funding Ontologies
 
