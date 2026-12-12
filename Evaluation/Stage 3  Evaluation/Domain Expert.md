@@ -44,7 +44,7 @@ The property review covered object and datatype properties. The expert left the 
 
 | Element | Expert feedback (summarised) | Revision or modelling decision |
 | --- | --- | --- |
-| `cco:Agent` | In transfer pricing, *agent* commonly refers to a person or legal entity acting on behalf of another party. | Clarified the broader regulatory meaning in the class definition. |
+| `cco:Agent` |  *agent* commonly refers to a person or legal entity acting on behalf of another party. | Clarified the broader regulatory meaning in the class definition. |
 | `cco:RoleHolding` | *Holding* could suggest a holding company in corporate law. | Clarified the time-bounded association between an agent and a role and added *Role Assignment* as a `skos:altLabel`. |
 | `cco:Permission` | The expert preferred *authorisation* in a legal context. | Retained the deontic class and added *Authorisation* as a `skos:altLabel`. |
 | `cco:Resource` | The expert suggested explicitly including financial assets. | Added financial assets to the definition of a resource. |
