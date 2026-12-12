@@ -11,8 +11,10 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 > **Ontology IRI:** `https://www.w3id.org/cco/cco`  
 > **Namespace:** `https://www.w3id.org/cco/cco#`  
 > **Preferred prefix:** `cco:`  
-> **GitHub releases:** [CONR v1.1](https://github.com/RGU-Computing/CCO/releases/tag/v1.1) · [CCO v1.0](https://github.com/RGU-Computing/CCO/releases/tag/v1.0)  
+> **GitHub releases:** [CONR v1.1](https://github.com/RGU-Computing/CCO/releases/tag/v1.1) · [CCO v1.0](https://github.com/RGU-Computing/CCO/releases/tag/v1.0)
+> 
 > **Zenodo archives:** [CONR v1.1](https://doi.org/10.5281/zenodo.25130806) (Current) · [CCO v1.0](https://doi.org/10.5281/zenodo.20703108) (Previous)
+> 
 > **Documentation:** [Ontology documentation](https://www.w3id.org/cco/cco) · [What's new in v1.1](#whats-new-in-v11)
 
 ## What's new in v1.1
