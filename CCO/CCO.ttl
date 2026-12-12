@@ -17,7 +17,7 @@
                                 dcterms:abstract "CONR represents regulated actions, resources, roles, conditions, exceptions, and temporal scope. Two education funding use cases demonstrate how to extend CONR with selected EFRO terms and reuse its modelling patterns across four jurisdictions. The evaluation comprises schema verification using competency questions, domain expert review, and an LLM-assisted assessment across four compliance domains."@en ;
                                 dcterms:contributor "David Corsar" ,
                                                     "Ikechukwu Nkisi-Orji" ;
-                                dcterms:issued "2026-05-08"^^xsd:date ;
+                                dcterms:issued "2026-12-12"^^xsd:date ;
                                 dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
                                 dcterms:rights "CC-BY 4.0"@en ;
                                 owl:versionInfo "1.1" .
