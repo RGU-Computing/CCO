@@ -1,18 +1,18 @@
 # CONR: A Core Compliance Ontology for Modelling the Normative Structure of Regulations
 
 [![Release v1.1](https://img.shields.io/badge/Release-v1.1-blue)](https://github.com/RGU-Computing/CCO/releases/tag/v1.1)
-<!-- [![DOI v1.1](https://zenodo.org/badge/DOI/10.5281/zenodo.VERSION_ID.svg)](https://doi.org/10.5281/zenodo.VERSION_ID) -->
-<!-- [![DOI all versions](https://img.shields.io/static/v1?label=DOI%20all%20versions&message=10.5281%2Fzenodo.CONCEPT_ID&color=blue)](https://doi.org/10.5281/zenodo.CONCEPT_ID) -->
+[![Zenodo DOI for CONR v1.1](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.25130806-blue)](https://doi.org/10.5281/zenodo.25130806)
 [![Ontology: OWL](https://img.shields.io/badge/Ontology-OWL-orange)](./CCO/CCO.ttl)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
 [![Documentation](https://img.shields.io/badge/Documentation-w3id.org%2Fcco%2Fcco-darkblue)](https://www.w3id.org/cco/cco)
 
-CONR is a lightweight OWL ontology for modelling the normative structure of regulations. It links regulatory instruments to their issuing authorities and to the obligations, permissions, and prohibitions they specify. It represents prescribed actions, affected resources, applicable roles, conditions, exceptions, and temporal scope.
+CONR is a lightweight OWL ontology for modelling the normative structure of regulations. It links regulatory instruments to their issuing authorities and to the obligations, permissions, and prohibitions they specify. For each norm, it can represent the prescribed action, affected resources, applicable roles, conditions, exceptions, and period of applicability. It also represents when an agent holds a role.
 
 > **Ontology IRI:** `https://www.w3id.org/cco/cco`  
 > **Namespace:** `https://www.w3id.org/cco/cco#`  
 > **Preferred prefix:** `cco:`  
-> **Release history:** [CONR v1.1](https://github.com/RGU-Computing/CCO/releases/tag/v1.1) · [CCO v1.0](https://github.com/RGU-Computing/CCO/releases/tag/v1.0)  
+> **GitHub releases:** [CONR v1.1](https://github.com/RGU-Computing/CCO/releases/tag/v1.1) · [CCO v1.0](https://github.com/RGU-Computing/CCO/releases/tag/v1.0)  
+> **Zenodo archives:** [CONR v1.1](https://doi.org/10.5281/zenodo.25130806) · [CCO v1.0](https://doi.org/10.5281/zenodo.20703108)  
 > **Documentation:** [Ontology documentation](https://www.w3id.org/cco/cco) · [What's new in v1.1](#whats-new-in-v11)
 
 ## What's new in v1.1
