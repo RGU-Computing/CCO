@@ -1,16 +1,28 @@
 {
-  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "_comment" : "Created with OWL2VOWL (version 1.1.0), http://vowl.visualdataweb.org",
   "header" : {
     "languages" : [ "en", "undefined" ],
     "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "https://www.w3id.org/cco/cco" ],
+    "prefixList" : {
+      "owl" : "http://www.w3.org/2002/07/owl#",
+      "rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "cco" : "https://www.w3id.org/cco/cco#",
+      "dcterms" : "http://purl.org/dc/terms/",
+      "skos" : "http://www.w3.org/2004/02/skos/core#",
+      "xsd" : "http://www.w3.org/2001/XMLSchema#",
+      "" : "https://www.w3id.org/cco/cco#",
+      "dc" : "http://purl.org/dc/elements/1.1/",
+      "xml" : "http://www.w3.org/XML/1998/namespace",
+      "rdfs" : "http://www.w3.org/2000/01/rdf-schema#"
+    },
     "title" : {
-      "en" : "CCO: A Core Compliance Ontology for Modelling the Normative Structure of Regulations"
+      "en" : "CONR: A Core Compliance Ontology for Modelling the Normative Structure of Regulations"
     },
     "iri" : "https://www.w3id.org/cco/cco",
-    "version" : "1.0",
+    "version" : "1.1",
     "author" : [ "Umair Arshad" ],
     "description" : {
-      "en" : "A domain-independent core ontology for modelling the regulatory structure of regulations across diverse compliance domains. It captures regulations, norms including obligations, permissions, and prohibitions, conditions, exceptions, actions, roles, agents, resources, and regulatory authority agents and roles. The ontology supports temporal modelling of norm applicability and role holding, while enabling domain-specific extensions for specialised compliance contexts."
+      "en" : "CONR is a lightweight OWL ontology for modelling the normative structure of regulations across compliance domains. It represents regulatory instruments, their issuing authorities, and the obligations, permissions, and prohibitions they specify."
     },
     "other" : {
       "license" : [ {
@@ -42,28 +54,28 @@
         "value" : "CC-BY 4.0",
         "type" : "label"
       } ],
-      "abstract" : [ {
-        "identifier" : "abstract",
-        "language" : "undefined",
-        "value" : "Regulatory compliance applications increasingly combine Semantic Web representations with large language model (LLM); however, transforming regulatory text into structured models that support reliable querying and reasoning remains challenging. Formal ontologies and policy languages for modelling regulations often require domain-specific vocabularies and formal encodings of conditions and actions, which can make reuse across compliance domains challenging. This paper presents the Core Compliance Ontology (CCO), a domain-independent OWL ontology that provides a lightweight vocabulary for representing the obligations, permissions, and prohibitions defined in regulations, together with their applicability conditions, exceptions, role-based scope, and temporal validity. CCO models regulatory instruments and the agents and roles involved in issuing and complying with regulations, recording condition and action descriptions as plain text strings to support structured querying and retrieval-augmented generation workflows. The ontology is evaluated in two stages: first, through competency question-based SPARQL ASK verification over the CCO schema; second, through an LLM-assisted cross-domain evaluation examining CCO's applicability across education funding, finance, healthcare, and data protection regulations.",
-        "type" : "label"
-      } ],
       "versionInfo" : [ {
         "identifier" : "versionInfo",
         "language" : "undefined",
-        "value" : "1.0",
+        "value" : "1.1",
+        "type" : "label"
+      } ],
+      "abstract" : [ {
+        "identifier" : "abstract",
+        "language" : "en",
+        "value" : "CONR is a lightweight OWL ontology that provides a general model for representing the normative structure of regulations. Its seven modelling patterns link regulatory instruments to the norms they specify and capture deontic types, regulated actions, resources, roles, conditions, exceptions, and temporal scope. Two education funding use cases demonstrate how to extend CONR with selected terms from the Educational Funding Regulations Ontology (EFRO) and how to use CONR to construct ontologies from regulatory documents across four jurisdictions. CONR was evaluated through competency question-based schema verification, domain expert review, and an LLM-assisted assessment across four compliance domains.",
         "type" : "label"
       } ],
       "issued" : [ {
         "identifier" : "issued",
         "language" : "undefined",
-        "value" : "2026-05-08",
+        "value" : "2026-12-12",
         "type" : "label"
       } ],
       "title" : [ {
         "identifier" : "title",
         "language" : "en",
-        "value" : "CCO: A Core Compliance Ontology for Modelling the Normative Structure of Regulations",
+        "value" : "CONR: A Core Compliance Ontology for Modelling the Normative Structure of Regulations",
         "type" : "label"
       } ]
     }
@@ -73,70 +85,88 @@
     "id" : "9",
     "type" : "owl:Class"
   }, {
-    "id" : "11",
-    "type" : "owl:Class"
-  }, {
-    "id" : "12",
-    "type" : "owl:Class"
-  }, {
     "id" : "13",
     "type" : "owl:Class"
   }, {
-    "id" : "6",
+    "id" : "14",
     "type" : "owl:Class"
   }, {
-    "id" : "17",
+    "id" : "18",
     "type" : "owl:Class"
   }, {
-    "id" : "22",
-    "type" : "owl:intersectionOf"
+    "id" : "19",
+    "type" : "rdfs:Datatype"
   }, {
-    "id" : "28",
-    "type" : "owl:Class"
-  }, {
-    "id" : "30",
-    "type" : "owl:Class"
+    "id" : "21",
+    "type" : "rdfs:Datatype"
   }, {
     "id" : "8",
     "type" : "owl:Class"
   }, {
-    "id" : "26",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "39",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "40",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "1",
-    "type" : "owl:Class"
-  }, {
-    "id" : "44",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "4",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "45",
+    "id" : "23",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "24",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "20",
+    "id" : "27",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "16",
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "32",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "33",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "38",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "40",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "47",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "48",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "55",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "26",
     "type" : "owl:Class"
   }, {
     "id" : "10",
     "type" : "owl:Class"
   }, {
-    "id" : "37",
+    "id" : "4",
     "type" : "owl:Class"
   }, {
-    "id" : "19",
+    "id" : "30",
     "type" : "owl:Class"
   }, {
     "id" : "2",
@@ -176,7 +206,7 @@
       "IRI-based" : "Condition",
       "en" : "Condition"
     },
-    "id" : "11"
+    "id" : "13"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#Exception",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -193,7 +223,7 @@
       "IRI-based" : "Exception",
       "en" : "Exception"
     },
-    "id" : "12"
+    "id" : "14"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#RegulatoryAuthorityRole",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -210,8 +240,22 @@
       "IRI-based" : "RegulatoryAuthorityRole",
       "en" : "Regulatory Authority Role"
     },
-    "id" : "13",
-    "superClasses" : [ "8" ]
+    "id" : "18",
+    "superClasses" : [ "12" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "19",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "21",
+    "label" : {
+      "IRI-based" : "string"
+    }
   }, {
     "iri" : "https://www.w3id.org/cco/cco#Action",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -228,7 +272,28 @@
       "IRI-based" : "Action",
       "undefined" : "Action"
     },
-    "id" : "6"
+    "id" : "8"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "23",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "24",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "27",
+    "label" : {
+      "IRI-based" : "date"
+    }
   }, {
     "iri" : "https://www.w3id.org/cco/cco#Permission",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -245,8 +310,22 @@
       "IRI-based" : "Permission",
       "en" : "Permission"
     },
-    "id" : "17",
+    "id" : "28",
     "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "31",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "32",
+    "label" : {
+      "IRI-based" : "date"
+    }
   }, {
     "iri" : "https://www.w3id.org/cco/cco#RegulatoryAuthorityAgent",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -265,7 +344,7 @@
     },
     "intersection" : [ "10" ],
     "attributes" : [ "intersection" ],
-    "id" : "22"
+    "id" : "33"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#Obligation",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -282,7 +361,7 @@
       "IRI-based" : "Obligation",
       "en" : "Obligation"
     },
-    "id" : "28",
+    "id" : "38",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "https://www.w3id.org/cco/cco#Person",
@@ -300,8 +379,15 @@
       "IRI-based" : "Person",
       "en" : "Person"
     },
-    "id" : "30",
+    "id" : "17",
     "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "40",
+    "label" : {
+      "IRI-based" : "date"
+    }
   }, {
     "iri" : "https://www.w3id.org/cco/cco#Role",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -318,26 +404,33 @@
       "IRI-based" : "Role",
       "en" : "Role"
     },
-    "subClasses" : [ "13" ],
-    "id" : "8"
+    "subClasses" : [ "18" ],
+    "id" : "12"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#date",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "26",
+    "id" : "6",
     "label" : {
       "IRI-based" : "date"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#date",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "39",
+    "id" : "45",
     "label" : {
       "IRI-based" : "date"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#date",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "40",
+    "id" : "47",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "48",
     "label" : {
       "IRI-based" : "date"
     }
@@ -359,37 +452,16 @@
     },
     "id" : "1"
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "44",
-    "label" : {
-      "IRI-based" : "string"
-    }
-  }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#date",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "4",
+    "id" : "53",
     "label" : {
       "IRI-based" : "date"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#date",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "45",
-    "label" : {
-      "IRI-based" : "date"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "24",
-    "label" : {
-      "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#date",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "20",
+    "id" : "55",
     "label" : {
       "IRI-based" : "date"
     }
@@ -409,7 +481,7 @@
       "IRI-based" : "Resource",
       "en" : "Resource"
     },
-    "id" : "16"
+    "id" : "26"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#Agent",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -426,7 +498,7 @@
       "IRI-based" : "Agent",
       "en" : "Agent"
     },
-    "subClasses" : [ "30", "9" ],
+    "subClasses" : [ "17", "9" ],
     "id" : "10"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#Prohibition",
@@ -444,7 +516,7 @@
       "IRI-based" : "Prohibition",
       "en" : "Prohibition"
     },
-    "id" : "37",
+    "id" : "4",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "https://www.w3id.org/cco/cco#RoleHolding",
@@ -462,7 +534,7 @@
       "IRI-based" : "RoleHolding",
       "en" : "Role Holding"
     },
-    "id" : "19"
+    "id" : "30"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#Norm",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -479,7 +551,7 @@
       "IRI-based" : "Norm",
       "en" : "Norm"
     },
-    "subClasses" : [ "37", "28", "17" ],
+    "subClasses" : [ "4", "38", "28" ],
     "id" : "2"
   } ],
   "property" : [ {
@@ -487,76 +559,64 @@
     "type" : "owl:objectProperty"
   }, {
     "id" : "3",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "5",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "7",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "14",
+    "id" : "11",
     "type" : "owl:objectProperty"
   }, {
     "id" : "15",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "16",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "20",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "18",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "21",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "23",
-    "type" : "owl:datatypeProperty"
+    "id" : "22",
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "25",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "27",
     "type" : "owl:objectProperty"
   }, {
     "id" : "29",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "31",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "32",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "33",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "34",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "35",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "36",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
-    "id" : "38",
-    "type" : "rdfs:SubClassOf"
+    "id" : "37",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "39",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "41",
-    "type" : "owl:disjointWith"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "42",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "43",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "46",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "47",
+    "id" : "44",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "48",
-    "type" : "owl:disjointWith"
+    "id" : "46",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "49",
     "type" : "owl:datatypeProperty"
@@ -565,21 +625,57 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "51",
-    "type" : "owl:objectProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "52",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "53",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "54",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "55",
+    "id" : "56",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "57",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "56",
+    "id" : "58",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "59",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "60",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "61",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "62",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "63",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "64",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "65",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "66",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "67",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "68",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "69",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "70",
     "type" : "owl:objectProperty"
   } ],
   "propertyAttribute" : [ {
@@ -602,9 +698,14 @@
     "attributes" : [ "object" ],
     "id" : "0"
   }, {
+    "range" : "2",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "3"
+  }, {
     "iri" : "https://www.w3id.org/cco/cco#hasApplicabilityEnd",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "4",
+    "range" : "6",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -617,14 +718,13 @@
       "IRI-based" : "hasApplicabilityEnd",
       "en" : "has applicability end"
     },
-    "maxCardinality" : "1",
     "domain" : "2",
-    "attributes" : [ "functional", "datatype" ],
-    "id" : "3"
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "5"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasAction",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "6",
+    "range" : "8",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -639,11 +739,11 @@
     },
     "domain" : "2",
     "attributes" : [ "object" ],
-    "id" : "5"
+    "id" : "7"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#appliesToRole",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "8",
+    "range" : "12",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -658,11 +758,21 @@
     },
     "domain" : "2",
     "attributes" : [ "object" ],
-    "id" : "7"
+    "id" : "11"
+  }, {
+    "range" : "10",
+    "domain" : "9",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "15"
+  }, {
+    "range" : "10",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "16"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasException",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "12",
+    "range" : "14",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -677,7 +787,12 @@
     },
     "domain" : "2",
     "attributes" : [ "object" ],
-    "id" : "14"
+    "id" : "20"
+  }, {
+    "range" : "12",
+    "domain" : "18",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "22"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#allocatedTo",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -694,13 +809,13 @@
       "IRI-based" : "allocatedTo",
       "en" : "allocated to"
     },
-    "domain" : "16",
+    "domain" : "26",
     "attributes" : [ "object" ],
-    "id" : "15"
+    "id" : "25"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasEndTime",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "20",
+    "range" : "27",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -713,14 +828,13 @@
       "IRI-based" : "hasEndTime",
       "en" : "has end time"
     },
-    "maxCardinality" : "1",
-    "domain" : "19",
-    "attributes" : [ "functional", "datatype" ],
-    "id" : "18"
+    "domain" : "30",
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "29"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#holdsRole",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "19",
+    "range" : "30",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -735,11 +849,11 @@
     },
     "domain" : "10",
     "attributes" : [ "object" ],
-    "id" : "21"
+    "id" : "34"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasConditionExpression",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "24",
+    "range" : "21",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -752,13 +866,13 @@
       "IRI-based" : "hasConditionExpression",
       "en" : "has condition expression"
     },
-    "domain" : "11",
+    "domain" : "13",
     "attributes" : [ "datatype" ],
-    "id" : "23"
+    "id" : "35"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasStartTime",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "26",
+    "range" : "19",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -771,14 +885,13 @@
       "IRI-based" : "hasStartTime",
       "en" : "has start time"
     },
-    "cardinality" : "1",
-    "domain" : "19",
-    "attributes" : [ "functional", "datatype" ],
-    "id" : "25"
+    "domain" : "30",
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "36"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#appliesUnder",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "11",
+    "range" : "13",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -793,11 +906,11 @@
     },
     "domain" : "2",
     "attributes" : [ "object" ],
-    "id" : "27"
+    "id" : "37"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasRole",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "8",
+    "range" : "12",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -810,14 +923,9 @@
       "IRI-based" : "hasRole",
       "en" : "has role"
     },
-    "domain" : "19",
+    "domain" : "30",
     "attributes" : [ "object", "functional" ],
-    "id" : "29"
-  }, {
-    "range" : "2",
-    "domain" : "17",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "31"
+    "id" : "39"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#modifiesNorm",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -834,53 +942,78 @@
       "IRI-based" : "modifiesNorm",
       "en" : "modifies norm"
     },
-    "domain" : "12",
+    "domain" : "14",
     "attributes" : [ "object" ],
-    "id" : "32"
-  }, {
-    "range" : "2",
-    "domain" : "28",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "33"
-  }, {
-    "range" : "10",
-    "domain" : "30",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "34"
-  }, {
-    "range" : "8",
-    "domain" : "13",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "35"
-  }, {
-    "range" : "2",
-    "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "36"
-  }, {
-    "range" : "10",
-    "domain" : "9",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "38"
-  }, {
-    "range" : "37",
-    "domain" : "28",
-    "attributes" : [ "object", "anonymous" ],
     "id" : "41"
   }, {
-    "range" : "37",
-    "domain" : "17",
-    "attributes" : [ "object", "anonymous" ],
+    "iri" : "https://www.w3id.org/cco/cco#hasApplicabilityStart",
+    "baseIri" : "https://www.w3id.org/cco/cco",
+    "range" : "40",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Relates a norm to the date from which that norm becomes applicable.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasApplicabilityStart",
+      "en" : "has applicability start"
+    },
+    "maxCardinality" : "1",
+    "domain" : "2",
+    "attributes" : [ "datatype", "functional" ],
     "id" : "42"
   }, {
-    "range" : "30",
-    "domain" : "9",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "14",
+    "domain" : "2",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "43"
+  }, {
+    "iri" : "https://www.w3id.org/cco/cco#specifiesNorm",
+    "baseIri" : "https://www.w3id.org/cco/cco",
+    "range" : "2",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Relates a regulation to a norm specified by that regulation.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "specifiesNorm",
+      "en" : "specifies norm"
+    },
+    "minCardinality" : "1",
+    "domain" : "1",
+    "attributes" : [ "object" ],
+    "id" : "44"
+  }, {
+    "iri" : "https://www.w3id.org/cco/cco#hasApplicabilityEnd",
+    "baseIri" : "https://www.w3id.org/cco/cco",
+    "range" : "45",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Relates a norm to the date on which that norm ceases to be applicable.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasApplicabilityEnd",
+      "en" : "has applicability end"
+    },
+    "maxCardinality" : "1",
+    "domain" : "2",
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "46"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasValidityEnd",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "40",
+    "range" : "48",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -895,12 +1028,121 @@
     },
     "maxCardinality" : "1",
     "domain" : "1",
-    "attributes" : [ "functional", "datatype" ],
-    "id" : "46"
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "49"
+  }, {
+    "range" : "38",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "50"
+  }, {
+    "range" : "4",
+    "domain" : "28",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "51"
+  }, {
+    "iri" : "https://www.w3id.org/cco/cco#hasStartTime",
+    "baseIri" : "https://www.w3id.org/cco/cco",
+    "range" : "53",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Relates a Role Holding association to the date on which it begins.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasStartTime",
+      "en" : "has start time"
+    },
+    "cardinality" : "1",
+    "domain" : "30",
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "52"
+  }, {
+    "iri" : "https://www.w3id.org/cco/cco#hasEndTime",
+    "baseIri" : "https://www.w3id.org/cco/cco",
+    "range" : "55",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Relates a Role Holding association to the date on which it ends.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasEndTime",
+      "en" : "has end time"
+    },
+    "maxCardinality" : "1",
+    "domain" : "30",
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "54"
+  }, {
+    "iri" : "https://www.w3id.org/cco/cco#hasRole",
+    "baseIri" : "https://www.w3id.org/cco/cco",
+    "range" : "12",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Relates a Role Holding association to the role held by the agent.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasRole",
+      "en" : "has role"
+    },
+    "cardinality" : "1",
+    "domain" : "30",
+    "attributes" : [ "object", "functional" ],
+    "id" : "56"
+  }, {
+    "iri" : "https://www.w3id.org/cco/cco#hasValidityStart",
+    "baseIri" : "https://www.w3id.org/cco/cco",
+    "range" : "47",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Relates a regulation to the date on which its validity begins.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasValidityStart",
+      "en" : "has validity start"
+    },
+    "cardinality" : "1",
+    "domain" : "1",
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "57"
+  }, {
+    "iri" : "https://www.w3id.org/cco/cco#hasValidityEnd",
+    "baseIri" : "https://www.w3id.org/cco/cco",
+    "range" : "32",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Relates a regulation to the date on which its validity ends.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasValidityEnd",
+      "en" : "has validity end"
+    },
+    "domain" : "1",
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "58"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasObject",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "16",
+    "range" : "26",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -915,16 +1157,16 @@
     },
     "domain" : "2",
     "attributes" : [ "object" ],
-    "id" : "47"
+    "id" : "59"
   }, {
-    "range" : "2",
-    "domain" : "12",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "48"
+    "range" : "9",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "60"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasActionExpression",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "44",
+    "range" : "23",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -937,18 +1179,18 @@
       "IRI-based" : "hasActionExpression",
       "en" : "has action expression"
     },
-    "domain" : "6",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
-    "id" : "49"
+    "id" : "61"
   }, {
-    "range" : "17",
+    "range" : "38",
     "domain" : "28",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "50"
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "62"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasCondition",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "11",
+    "range" : "13",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -961,9 +1203,9 @@
       "IRI-based" : "hasCondition",
       "en" : "has condition"
     },
-    "domain" : "12",
+    "domain" : "14",
     "attributes" : [ "object" ],
-    "id" : "51"
+    "id" : "63"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#supersedes",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -982,7 +1224,7 @@
     },
     "domain" : "1",
     "attributes" : [ "object", "transitive" ],
-    "id" : "52"
+    "id" : "64"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#issues",
     "baseIri" : "https://www.w3id.org/cco/cco",
@@ -999,13 +1241,13 @@
       "IRI-based" : "issues",
       "en" : "issues"
     },
-    "domain" : "22",
+    "domain" : "33",
     "attributes" : [ "object" ],
-    "id" : "53"
+    "id" : "65"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasValidityStart",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "39",
+    "range" : "24",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -1018,14 +1260,13 @@
       "IRI-based" : "hasValidityStart",
       "en" : "has validity start"
     },
-    "cardinality" : "1",
     "domain" : "1",
-    "attributes" : [ "functional", "datatype" ],
-    "id" : "54"
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "66"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#hasApplicabilityStart",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "45",
+    "range" : "31",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -1038,14 +1279,23 @@
       "IRI-based" : "hasApplicabilityStart",
       "en" : "has applicability start"
     },
-    "maxCardinality" : "1",
     "domain" : "2",
-    "attributes" : [ "functional", "datatype" ],
-    "id" : "55"
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "67"
+  }, {
+    "range" : "2",
+    "domain" : "28",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "68"
+  }, {
+    "range" : "2",
+    "domain" : "38",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "69"
   }, {
     "iri" : "https://www.w3id.org/cco/cco#regulates",
     "baseIri" : "https://www.w3id.org/cco/cco",
-    "range" : "16",
+    "range" : "26",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -1060,6 +1310,6 @@
     },
     "domain" : "1",
     "attributes" : [ "object" ],
-    "id" : "56"
+    "id" : "70"
   } ]
 }

@@ -11,15 +11,15 @@
      xmlns:terms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="https://www.w3id.org/cco/cco">
         <dc:creator>Umair Arshad</dc:creator>
-        <dc:description xml:lang="en">A domain-independent core ontology for modelling the regulatory structure of regulations across diverse compliance domains. It captures regulations, norms including obligations, permissions, and prohibitions, conditions, exceptions, actions, roles, agents, resources, and regulatory authority agents and roles. The ontology supports temporal modelling of norm applicability and role holding, while enabling domain-specific extensions for specialised compliance contexts.</dc:description>
-        <dc:title xml:lang="en">CCO: A Core Compliance Ontology for Modelling the Normative Structure of Regulations</dc:title>
-        <terms:abstract>Regulatory compliance applications increasingly combine Semantic Web representations with large language model (LLM); however, transforming regulatory text into structured models that support reliable querying and reasoning remains challenging. Formal ontologies and policy languages for modelling regulations often require domain-specific vocabularies and formal encodings of conditions and actions, which can make reuse across compliance domains challenging. This paper presents the Core Compliance Ontology (CCO), a domain-independent OWL ontology that provides a lightweight vocabulary for representing the obligations, permissions, and prohibitions defined in regulations, together with their applicability conditions, exceptions, role-based scope, and temporal validity. CCO models regulatory instruments and the agents and roles involved in issuing and complying with regulations, recording condition and action descriptions as plain text strings to support structured querying and retrieval-augmented generation workflows. The ontology is evaluated in two stages: first, through competency question-based SPARQL ASK verification over the CCO schema; second, through an LLM-assisted cross-domain evaluation examining CCO&apos;s applicability across education funding, finance, healthcare, and data protection regulations.</terms:abstract>
+        <dc:description xml:lang="en">CONR is a lightweight OWL ontology for modelling the normative structure of regulations across compliance domains. It represents regulatory instruments, their issuing authorities, and the obligations, permissions, and prohibitions they specify.</dc:description>
+        <dc:title xml:lang="en">CONR: A Core Compliance Ontology for Modelling the Normative Structure of Regulations</dc:title>
+        <terms:abstract xml:lang="en">CONR is a lightweight OWL ontology that provides a general model for representing the normative structure of regulations. Its seven modelling patterns link regulatory instruments to the norms they specify and capture deontic types, regulated actions, resources, roles, conditions, exceptions, and temporal scope. Two education funding use cases demonstrate how to extend CONR with selected terms from the Educational Funding Regulations Ontology (EFRO) and how to use CONR to construct ontologies from regulatory documents across four jurisdictions. CONR was evaluated through competency question-based schema verification, domain expert review, and an LLM-assisted assessment across four compliance domains.</terms:abstract>
         <terms:contributor>David Corsar</terms:contributor>
         <terms:contributor>Ikechukwu Nkisi-Orji</terms:contributor>
-        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-05-08</terms:issued>
+        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-12</terms:issued>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <terms:rights xml:lang="en">CC-BY 4.0</terms:rights>
-        <owl:versionInfo>1.0</owl:versionInfo>
+        <owl:versionInfo>1.1</owl:versionInfo>
     </owl:Ontology>
     
 
