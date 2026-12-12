@@ -1,18 +1,24 @@
-# Stage 2 Evaluation - Step 2
+# Stage 3, Step 2: ABox Generation and Structural Validation
 
-This folder contains the ABox generation, SPARQL evaluation, and SHACL validation resources for Stage 2 of the CCO evaluation.
+This folder contains the generated RDF instance graphs (ABoxes), SPARQL queries, SHACL shapes, and results for Step 2 of the CONR evaluation.
+
+## Overview
+
+We selected a stratified random sample of 156 competency questions (CQs) from those that DeepSeek-V3.1 judged supported in Step 1, with proportional sampling across the four domains. For each sampled CQ, DeepSeek-V3 generated an ABox from the source provision and relevant CONR schema elements. It then used the CQ and its ABox to generate a SPARQL `SELECT` query.
+
+We checked each ABox against manually authored SHACL shapes and executed the corresponding query against that ABox. Of the 156 ABoxes, 154 passed the SHACL checks. Of the 156 queries, 142 returned at least one matching result.
 
 ## Files
 
-- `ABox and Sparql generation and evaluation.ipynb` — Jupyter notebook for generating ABox instances and SPARQL queries, and evaluating competency questions.
-- `cco_shapes.ttl` — SHACL shapes file for validating ABox instances against CCO structural constraints
-- `validation_results.csv` — Results of SHACL validation and SPARQL evaluation across all competency questions
+- `ABox and Sparql generation and evaluation.ipynb` contains the notebook for generating ABoxes and SPARQL queries and checking whether each query retrieves matching data.
+- `cco_shapes.ttl` contains the SHACL shapes used to check the generated ABoxes against CONR structural constraints.
+- `validation_results.csv` contains the SHACL and SPARQL results for the 156 sampled CQs.
 
 ## Folder
 
-- `abox-sparql results/` — Contains the generated ABox instance data (TTL) and SPARQL competency question queries for each evaluated provision
+- `abox-sparql results/` contains the generated ABoxes in Turtle format and the corresponding SPARQL queries for the sampled CQs.
 
 ## Namespaces
 
-- CCO: `https://www.w3id.org/cco/cco#`
-- ABox: `https://www.w3id.org/cco/abox#`
+- CONR vocabulary (`cco:`): `https://www.w3id.org/cco/cco#`
+- ABox instances: `https://www.w3id.org/cco/abox#`
