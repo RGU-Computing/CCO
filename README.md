@@ -12,7 +12,7 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 > **Namespace:** `https://www.w3id.org/cco/cco#`  
 > **Preferred prefix:** `cco:`  
 > **GitHub releases:** [CONR v1.1](https://github.com/RGU-Computing/CCO/releases/tag/v1.1) · [CCO v1.0](https://github.com/RGU-Computing/CCO/releases/tag/v1.0)  
-> **Zenodo archives:** Current [CONR v1.1](https://doi.org/10.5281/zenodo.25130806) · Previous [CCO v1.0](https://doi.org/10.5281/zenodo.20703108)  
+> **Zenodo archives:** [CONR v1.1](https://doi.org/10.5281/zenodo.25130806) (Current) · [CCO v1.0](https://doi.org/10.5281/zenodo.20703108) (Previous)
 > **Documentation:** [Ontology documentation](https://www.w3id.org/cco/cco) · [What's new in v1.1](#whats-new-in-v11)
 
 ## What's new in v1.1
@@ -24,15 +24,6 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 | Ontology files | The [v1.0 core ontology](https://github.com/RGU-Computing/CCO/blob/v1.0/CCO/CCO.ttl) records the version used for evaluation. | The [core ontology](./CCO/CCO.ttl) carries the updated CONR metadata. A separate file, `CONR-expert-refined.ttl`, records the post-review changes to three class definitions and two alternative labels. |
 | Education funding use cases | Demonstrated how to extend the core ontology using selected EFRO terms. | Added a second use case showing how CONR and its modelling patterns guide ontology construction from education funding regulations across four jurisdictions. |
 | BFO alignment | Included a subclass mapping from `cco:RoleHolding` to BFO process. | Removed this mapping from the alignment module. |
-
-
-## Documentation and archive
-
-- **CONR ontology (Turtle):** [CCO/CCO.ttl](./CCO/CCO.ttl)
-- **Ontology documentation:** [https://www.w3id.org/cco/cco](https://www.w3id.org/cco/cco)
-- - **Current CONR release on Zenodo:** [VERSION-DOI](https://doi.org/VERSION-DOI)
-- - **Previous CCO release on Zenodo:** [10.5281/zenodo.20703107](https://doi.org/10.5281/zenodo.20703107)
-- **Ontology licence:** Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ---
 ## CONR Statistics
