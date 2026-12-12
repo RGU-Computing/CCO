@@ -31,6 +31,9 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 ---
 
 ### CONR Conceptual Model
+
+Figure 1 shows how a regulation links to the norms it specifies and how each norm relates to its action, resources, applicable roles, conditions, and exceptions. The `RoleHolding` class records which agent holds a role and during which period.
+
 <div align="center">
 <img src="docs/figures/model-diagram.png" width="600" alt="CONR Conceptual Model"/>
 </div>
@@ -40,6 +43,8 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 ---
 
 ## CONR Statistics
+
+The table summarises the [CONR core ontology](./CCO/CCO.ttl). 
  
 | Metric | Count |
 |--------|:-----:|
@@ -60,12 +65,14 @@ CONR is a lightweight OWL ontology for modelling the normative structure of regu
 ---
 
 ### CONR Layered Architecture
+
+As Figure 2 illustrates, CONR is a general model that can be specialised for compliance domains such as education, data protection, healthcare, and finance. These domain-level extensions can be further specialised to represent a particular regulatory context, such as a specific education funding regulation. This repository includes the CONR extension for education funding.
+
 <div align="center">
 <img src="docs/figures/CONR-layering.png" width="600" alt="cco Conceptual Model"/>
 </div>
 
-
-*Figure 2: Intended layered use of CONR, showing domain-specific extensions instantiated with representative regulations from different compliance domains.*
+**Figure 2. Intended layered use of CONR, showing how domain extensions can be further specialised for specific regulatory contexts.**
 
 ---
 
@@ -84,6 +91,8 @@ This example draws on all seven modelling patterns: the regulation and norm patt
 </div>
 
 *Figure 3: CONR instantiation of selected requirements from GDPR Article 33. The figure shows an ABox example: the first line in each node denotes an individual, while the class type is shown in brackets. Quoted text boxes and date values denote datatype literals. Italic edge labels denote CONR properties. Dashed arrows denote CONR:modifiesNorm links from exceptions to the norms they modify.*
+
+[View the full-size GDPR Article 33 modelling example](./docs/figures/GDPR%20Example.png)
 
 ---
 
@@ -139,6 +148,24 @@ README.md                       # This file
 Related Ontologies Comparison.md          # cco comparison with existing ontologies
 
 ```
+---
+
+## Use Cases
+
+We demonstrate two uses of CONR in education funding: extending the core ontology with an existing domain vocabulary and using the core schema and its modelling patterns to construct ontologies from regulatory documents.
+
+### Use Case 1: Extending CONR with EFRO
+
+The CONR education extension uses subclass axioms to align selected classes from the Educational Funding Regulations Ontology (EFRO) with CONR classes. For example, `efro:FundingCondition` is a subclass of `cco:Condition`. The extension also defines 13 education-specific roles and links each to a corresponding EFRO concept through `skos:closeMatch`. For example, `edu:StudentRole` is a subclass of `cco:Role` and links to `efro:Student` through `skos:closeMatch`.
+
+[EFRO ontology IRI](http://www.w3id.org/efro/efro) · [EFRO documentation](https://rgu-computing.github.io/EFRO/EFRO/docs/index-en.html) · [CONR education extension and EFRO alignments](./Use-Cases/Usecase%201%20-%20EFRO-Extension/)
+
+### Use Case 2: CONR-Guided Construction of Education Funding Ontologies
+
+We used CONR as a shared schema and drew on its modelling patterns to construct education funding ontologies from regulatory documents in the United Kingdom, the United States, Canada, and Australia. The workflow retrieves relevant schema terms and patterns for each selected provision, generates RDF fragments, and validates them with SHACL. It then consolidates classes within each jurisdiction and aligns related classes across jurisdictions.
+
+[Ontology construction workflow, code, and generated ontologies](https://github.com/RGU-Computing/Synthesising-Regulatory-Ontologies)
+
 ---
 
 ## Evaluation
