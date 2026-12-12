@@ -48,5 +48,5 @@ The property review covered object and datatype properties. The expert left the 
 | `cco:RoleHolding` | *Holding* could suggest a holding company in corporate law. | Clarified the time-bounded association between an agent and a role and added *Role Assignment* as a `skos:altLabel`. |
 | `cco:Permission` | The expert preferred *authorisation* in a legal context. | Retained the deontic class and added *Authorisation* as a `skos:altLabel`. |
 | `cco:Resource` | The expert suggested explicitly including financial assets. | Added financial assets to the definition of a resource. |
-| Temporal modelling | The expert distinguished a period during which an action may occur from the deadline for performing it. | Added the norm-level datatype property `cco:hasDeadline` to record when a required action must be completed. |
+| Temporal modelling | The expert distinguished between a period allowed for completing an action and a specific deadline for completing it. | Retained the existing definition. The property records the date on which a norm ceases to apply. |
 
