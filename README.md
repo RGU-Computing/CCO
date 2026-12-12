@@ -8,6 +8,7 @@
 
 CONR is a lightweight OWL ontology for modelling the normative structure of regulations. It links a regulatory instrument to the authority that issues it and to the norms it specifies. Each norm can be represented as an obligation, permission, or prohibition, together with the action it governs, the resources affected, and the roles to which it applies. Conditions describe when a norm applies, and exceptions identify circumstances that modify its applicability or force. CONR also distinguishes the period during which a norm applies from the period during which a person or organisation holds a role. For example, in education funding, a reporting obligation can apply to a provider role, and a separate role-holding record can identify which organisation holds that role during a given period. Domain extensions can introduce specialised roles and resources while reusing these core classes and relationships.
 
+---
 > **Ontology IRI:** `https://www.w3id.org/cco/cco`  
 > **Namespace:** `https://www.w3id.org/cco/cco#`  
 > **Preferred prefix:** `cco:`  
