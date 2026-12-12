@@ -135,6 +135,67 @@ This example draws on all seven modelling patterns: the regulation and norm patt
 
 ---
 
+## Repository Structure
+
+The main files and folders are listed below.
+
+```text
+CCO/
+  CCO.ttl                            # CONR core ontology in Turtle format
+
+CCO-BFO-Alignment/
+  CCO-BFO-Alignment.ttl              # Alignment module
+  README.md                          # Alignment documentation
+
+Ontology Design Pattern/
+  Design Patterns.md                 # The seven CONR modelling patterns
+  Related ontologies Comparison.md   # Comparison of seven legal and compliance resources
+
+Use-Cases/
+  README.md                          # Overview of both use cases and link to the construction project
+  usecase_2.png                      # Education funding ontology construction workflow
+  Usecase 1 - EFRO-Extension/
+    README.md                        # Education extension and EFRO alignments
+    CCO-Education.ttl                # Education-specific roles and EFRO mappings
+    CCO_V1.ttl                       # Local copy of the core ontology
+    catalog-v001.xml                 # Local ontology import mappings
+    imports/
+      efro_module.owl                # Selected EFRO module
+
+Evaluation/
+  README.md                          # Overview of the three evaluation stages
+  Stage 1 Evaluation/
+    CQ Based SPARQL Verification.md  # 20 design CQs and their SPARQL queries
+  Stage 2 Evaluation/
+    Domain Expert.md                 # Domain expert assessment 
+    CONR-expert-refined.ttl          # Ontology refined after expert review
+  Stage 3 Evaluation/
+    Step 1/
+      README.md                      # CQ generation and CONR assessment
+      Generation.ipynb               # CQ generation notebook
+      dataset/                       # Source regulatory documents
+      LLM generated CQs/             # Generated CQs grouped by domain
+      CQs Evaluation.csv             # LLM judgements for 1,587 CQs
+      Human_Evaluation.csv           # Human review of 240 support judgements
+    Step 2/
+      README.md                      # ABox generation and structural validation
+      ABox and Sparql generation and evaluation.ipynb
+      abox-sparql results/           # Generated ABoxes and SPARQL queries
+
+docs/
+  index-en.html                      # Ontology documentation
+  figures/
+    model-diagram.png                # CONR conceptual model
+    CONR-layering.png                # Layered architecture
+    GDPR Example.png                 # GDPR Article 33 modelling example
+
+LICENSE.md                           # CC BY 4.0 licence
+README.md                            # Repository overview
+```
+
+---
+
+
 ## Use Cases
 
 We demonstrate two uses of CONR in education funding: extending the core ontology with an existing domain vocabulary and using the core schema and its modelling patterns to construct ontologies from regulatory documents.
@@ -190,7 +251,7 @@ One domain expert with 20 years of experience in regulatory compliance reviewed 
 ---
 
 ## License
-This ontology is licensed under the Creative Commons Attribution 4.0 International License (CC-BY 4.0).
+LICENSE.md    # Creative Commons Attribution 4.0 International licence
 
 ---
 
