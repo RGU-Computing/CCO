@@ -202,7 +202,8 @@ The workflow then deduplicates and clusters classes within each jurisdiction, al
 
 *Figure 4. CONR-guided construction of education funding ontologies across four jurisdictions. The four phases are (1) preparation, (2) retrieval, (3) extraction and validation, and (4) consolidation and evaluation.*
 
-[Ontology construction workflow, code, and generated ontologies](https://github.com/RGU-Computing/Synthesising-Regulatory-Ontologies)
+**[Ontology construction workflow, code, and generated ontologies](https://github.com/RGU-Computing/Synthesising-Regulatory-Ontologies)**
+
 ---
 
 ## Evaluation
