@@ -82,7 +82,7 @@ CONR uses seven modelling patterns to represent recurring structures in regulati
 
 We reviewed seven legal and compliance resources to identify recurring structures that informed CONR’s modelling patterns. The comparison shows which of the nine selected modelling features each resource covers.
 
-[View the comparison of related ontologies]([Ontology Design Pattern/Related ontologies Comparison.md](https://github.com/RGU-Computing/CCO/blob/main/Ontology%20Design%20Pattern/Related%20ontologies%20Comparison.md))
+[View the comparison of related ontologies](https://github.com/RGU-Computing/CCO/blob/main/Ontology%20Design%20Pattern/Related%20ontologies%20Comparison.md))
 
 ---
 
