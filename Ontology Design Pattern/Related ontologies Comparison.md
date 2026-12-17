@@ -10,7 +10,7 @@ The table below compares CONR's core structural concepts against seven represent
 | Norm-regulation link | ✓ | ✓ | ✓ | ◐ | ◐ | ✓ | ✗ | **✓** |
 | Conditions | ◐ | ✓ | ◐ | ✓ | ◐ | ✓ | ✗ | **✓** |
 | Exceptions | ✓ | ✓ | ◐ | ✗ | ◐ | ◐ | ✗ | **✓** |
-| Role-based applicability | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | **✓** |
+| Role-based applicability | ◐ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | **✓** |
 | Agents | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | **✓** |
 | Temporal validity / applicability | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | **✓** |
 | Actions | ✓ | ◐ | ✓ | ✓ | ✗ | ✗ | ✗ | **✓** |
@@ -23,7 +23,7 @@ Scoring: ✓ = 1, ◐ = 0.5, ✗ = 0.
 
 | Ontology | ✓ | ◐ | ✗ | Coverage |
 |----------|:-:|:-:|:-:|:--------:|
-| LKIF | 8 | 1 | 0 | 94% |
+| LKIF (including extended modules) | 7 | 2 | 0 | 88.9% |
 | LegalRuleML | 7 | 1 | 1 | 83% |
 | ODRL | 6 | 2 | 1 | 78% |
 | FIBO | 6 | 1 | 2 | 72% |
