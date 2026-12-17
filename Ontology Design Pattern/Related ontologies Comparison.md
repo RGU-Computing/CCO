@@ -4,7 +4,7 @@ The table below compares CONR's core structural concepts against seven represent
 
 **Legend:** ✓ explicitly modelled · ◐ partial or different form · ✗ not modelled
 
-| Concepts | LKIF | LegalRuleML | ODRL | FIBO | GDPRtEXT | NRV | CoMOn | **CONR** |
+| Concepts | LKIF (including extended modules) | LegalRuleML | ODRL | FIBO | GDPRtEXT | NRV | CoMOn | **CONR** |
 |---------|:----:|:-----------:|:----:|:----:|:--------:|:---:|:-----:|:-------:|
 | Deontic types (Obligation / Permission / Prohibition) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ◐ | **✓** |
 | Norm-regulation link | ✓ | ✓ | ✓ | ◐ | ◐ | ✓ | ✗ | **✓** |
@@ -31,4 +31,4 @@ Scoring: ✓ = 1, ◐ = 0.5, ✗ = 0.
 | GDPRtEXT | 3 | 3 | 3 | 50% |
 | CoMOn | 0 | 1 | 8 | 6% |
 
-CONR covers all nine recurring structural features identified in the review. Across the seven comparison resources, weighted coverage ranges from 6% to 94%, averaging 63.5%. CONR consolidates them into a single lightweight core.
+CONR covers all nine structural features identified in the review. Across the seven comparison resources, weighted coverage ranges from 5.6% for CoMOn to 88.9% for LKIF, with a mean of 62.7% (39.5 of 63 possible points).
